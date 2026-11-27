@@ -8,6 +8,10 @@ The main presentation lives in `showcase/`. Its seven hash routes are Overview, 
 
 There is no build step. GitHub Pages publishes `main` from the repository root. Asset URLs use the `/second-grain-timber/` base path, so a local server must mount this folder at that path.
 
+## Reproduce
+
+The screening code and the offline allocation baseline are in [second-grain-reproduce](https://github.com/yixumochi/second-grain-reproduce). That repository holds the programs and three specimen photographs. The full photograph set and the model weights are not in git. This site displays saved records and does not run the models.
+
 ## Presentation refinement
 
 The November 2026 Impeccable pass adds a research overview, a shared reading hierarchy, self-hosted Newsreader and Public Sans, readable evidence captions, canonical navigation, lazy viewer loading and static fallbacks for response animations. Original research JSON, drawings, photographs and films are unchanged.
