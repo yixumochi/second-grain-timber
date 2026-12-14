@@ -79,7 +79,17 @@ python -m http.server 8000 --bind 127.0.0.1
 
 Open [the local showcase](http://127.0.0.1:8000/second-grain-timber/showcase/). The site uses the `/second-grain-timber/` base path and publishes directly from the root of `main` on GitHub Pages.
 
-The historical navigation test is `node --test tests/navigation.test.cjs` from the checkout root. Its fixtures currently need updating for the cover and chapter navigation. [Navigation test](tests/navigation.test.cjs)
+### Check the published evidence
+
+The shelter ledger contains 156 cut pieces from 87 source bars. One piece is recorded as surplus. The remaining 155 displayed parts map to 125 parent members. [Follow a part from stock to the model](https://github.com/yixumochi/second-grain-reproduce/blob/main/docs/engineering-validation.md#trace-a-part-to-stock).
+
+Run the checks from this checkout with Node.js.
+
+```sh
+node --test tests/ai-evidence.test.cjs tests/navigation.test.cjs
+```
+
+The [six evidence tests](tests/ai-evidence.test.cjs) check archived images, geometry and saved design records. The [eight navigation tests](tests/navigation.test.cjs) exercise the cover, chapter links and workflow views in a simulated document. For a separate check against the companion repository, follow the [replay instructions](https://github.com/yixumochi/second-grain-reproduce/blob/main/docs/engineering-validation.md#run-the-checks).
 
 ### Credits
 
