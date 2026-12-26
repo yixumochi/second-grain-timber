@@ -2,8 +2,8 @@
 (() => {
   const aliases = {evidence:'materials',comparison:'cases',boundaries:'cases',films:'overview'};
   const archiveRoutes = new Set(['nodes','revision-decisions']);
-  const titles = {cover:'Reclaimed timber research',overview:'Designing with reclaimed timber',materials:'Material AI',algorithm:'Design Agent',cases:'Case Studies',case1:'Timber Shelter',case2:'Contour Bench',case3:'Open Pavilion','film-design-agent':'Design Agent Video','film-stock-allocation':'Stock → Cut Part → Building'};
-  const primaryRoutes = {materials:'material-workflow',algorithm:'design-workflow'};
+  const titles = {cover:'Reclaimed timber research',overview:'Designing with reclaimed timber',materials:'Material Intelligence',algorithm:'Computational Design',design:'Computational Design',allocation:'Material Allocation',feedback:'Adaptive Feedback',cases:'Architectural Applications',case1:'Timber Shelter',case2:'Contour Bench',case3:'Open Pavilion','film-design-agent':'Design Agent Video','film-stock-allocation':'Stock → Cut Part → Building'};
+  const primaryRoutes = {materials:'material-workflow',algorithm:'design'};
   let active;
   function hydrateMedia(panel) {
     const attributes = ['src', 'srcset', 'poster', 'href'];
@@ -37,10 +37,15 @@
     const navChapter = /^case\d$/.test(chapter) ? 'cases' : primaryRoutes[chapter] || chapter;
     document.querySelectorAll('[data-chapter]').forEach(el => { el.hidden = el.dataset.chapter !== chapter; });
     const indexLink = document.querySelector('[data-index-link]');
-    indexLink.textContent = chapter === 'overview' ? 'Index' : '← Back';
-    indexLink.setAttribute('aria-label', chapter === 'overview' ? 'Research index' : 'Back to research index');
+    indexLink.setAttribute('aria-label', '00 Research overview');
     document.querySelectorAll('.chapter-nav a').forEach(link => {
-      if (link.hash === '#' + navChapter) link.setAttribute('aria-current','page');
+      if (link.hash === '#' + navChapter) {
+        link.setAttribute('aria-current','page');
+        const nav = link.parentElement;
+        if (nav && nav.scrollWidth > nav.clientWidth) {
+          nav.scrollLeft = link.offsetLeft - (nav.clientWidth - link.offsetWidth) / 2;
+        }
+      }
       else link.removeAttribute('aria-current');
     });
     document.body.dataset.activeChapter = chapter;
@@ -81,7 +86,7 @@
         const heading = [...panel.querySelectorAll('h1,h2')].find(item => !item.closest('[hidden]'));
         const previousRoute = /^case\d$/.test(active) ? 'cases' : primaryRoutes[active] || active;
         const cardRoute = chapter === 'overview' ? previousRoute : active;
-        const card = panel.querySelector(`.research-index-card[href="#${cardRoute}"]`);
+        const card = panel.querySelector(`.sg a[href="#${cardRoute}"]`);
         if (card) card.focus({preventScroll:true});
         else if (heading) { heading.tabIndex = -1; heading.focus({preventScroll:true}); }
       }

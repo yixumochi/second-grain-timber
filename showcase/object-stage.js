@@ -29,7 +29,7 @@ const records = {
       image: 'assets/ai-process/115200-automatic-detail.jpg', alt: 'Enlarged photo of crack-like candidate C01 on beam 115200',
       caption: 'C01 · candidate marked in seller view 01', evidence: savedCloud,
       kicker: '04 / DEFECT & TRIM', title: 'A shorter usable interval',
-      copy: 'The proposed cut leaves 828.24 mm. A 900 mm member no longer fits; a 600 mm member still fits. Crack depth remains unknown.',
+      copy: 'The proposed cut leaves ≈830 mm. A 900 mm member no longer fits; a 600 mm member still fits. Crack depth remains unknown.',
       href: '#ai-defect', label: 'Compare the trim scenarios',
     },
   },

@@ -32,7 +32,7 @@ function setup(initial=''){
       };
     }
   }
-  const links=['overview','material-workflow','design-workflow','cases'].map(id=>({hash:'#'+id,attrs:{},setAttribute(k,v){this.attrs[k]=v},removeAttribute(k){delete this.attrs[k]}}));
+  const links=['overview','material-workflow','design','cases','allocation','feedback'].map(id=>({hash:'#'+id,attrs:{},setAttribute(k,v){this.attrs[k]=v},removeAttribute(k){delete this.attrs[k]}}));
   const document={readyState:'complete',title:'',body:{dataset:{}},getElementById(id){return ids[id]||null},querySelectorAll(s){return s==='[data-chapter]'?chapters:s==='.chapter-nav a'?links:[]},querySelector(s){return s==='[data-index-link]'?indexLink:chapters.find(c=>s.includes('"'+c.id+'"'))}};
   const location={hash:initial,replace(url){this.replaced=url}};
   const window={scrollTo(){scrolls.push('top')},dispatchEvent(e){events.push(e)}};
@@ -71,4 +71,21 @@ test('workflow and evidence links switch views within their own chapters',()=>{
   assert.equal(s.document.body.dataset.activeChapter,'algorithm');
   assert.equal(s.document.body.dataset.chapterView,'diagram');
   assert.equal(s.links[2].attrs['aria-current'],'page');
+});
+
+test('research chapters select one panel and highlight their own route',()=>{
+  const s=setup('#overview');
+  for(const id of ['design','allocation','feedback','cases','overview']){
+    s.go('#'+id);
+    assert.deepEqual(s.chapters.filter(c=>!c.hidden).map(c=>c.id),[id]);
+    assert.deepEqual(s.links.filter(a=>a.attrs['aria-current']).map(a=>a.hash),['#'+id]);
+  }
+});
+test('both films retain their fragments inside the relevant chapter',()=>{
+  const html=fs.readFileSync(path.join(__dirname,'../showcase/index.html'),'utf8');
+  for(const [chapter,id] of [['design','film-design-agent'],['allocation','film-stock-allocation']]){
+    const block=html.split('data-chapter="'+chapter+'"')[1].split('data-chapter=')[0];
+    assert.ok(block.includes('<section id="'+id+'"'));
+    assert.match(block,/<source data-media-src="[^"]+\.mp4"/);
+  }
 });

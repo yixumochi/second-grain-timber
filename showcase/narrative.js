@@ -46,7 +46,7 @@ get('assets/narrative/defect-experiments.json').then(experiments=>{
       {kind:'excluded',length:r.excluded_mm,label:'Excluded region'}];
   $('#defect-ledger').innerHTML=`<div class="eyebrow">1,104.9 mm SOURCE / SAVED SCENARIO</div>${barMarkup(r.source_length_mm,segments)}`;
   $('#defect-outcome').className='defect-value';
-  $('#defect-outcome').innerHTML=demand===600?'<strong>600 mm fits.</strong><small>Saved result: OPTIMAL for this isolated demand. 225.24 mm retained offcut after the 3 mm allocation kerf.</small>':'<strong>900 mm no longer fits.</strong><small>Saved result: OPTIMAL before the exclusion → INFEASIBLE after it. The remaining continuous segment is 828.24 mm.</small>';
+  $('#defect-outcome').innerHTML=demand===600?'<strong>600 mm fits.</strong><small>Saved result: OPTIMAL for this isolated demand. ≈225 mm retained offcut after the 3 mm allocation kerf.</small>':'<strong>900 mm no longer fits.</strong><small>Saved result: OPTIMAL before the exclusion → INFEASIBLE after it. The remaining continuous segment is ≈830 mm.</small>';
   all('[data-demand]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.demand)===demand?'true':'false'));
  }
  all('[data-demand]').forEach(b=>b.addEventListener('click',()=>defect(Number(b.dataset.demand))));defect(900);
