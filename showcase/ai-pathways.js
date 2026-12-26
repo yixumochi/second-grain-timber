@@ -93,8 +93,8 @@ controls('[data-demand]').forEach(button => button.addEventListener('click', () 
   line.classList.toggle('is-feasible',feasible);
   line.querySelector('strong').textContent = feasible ? 'After trim: feasible' : 'After trim: infeasible';
   byId('demand-explanation').textContent = feasible
-    ? 'The 600 mm probe still fits. Its saved allocation uses a further 3 mm kerf and leaves 225.24 mm of selected offcut.'
-    : 'The 900 mm demand no longer fits the proposed 828.24 mm usable interval.';
+    ? 'The 600 mm probe still fits. Its saved allocation uses a further 3 mm kerf and leaves ≈225 mm of selected offcut.'
+    : 'The 900 mm demand no longer fits the proposed ≈830 mm usable interval.';
 }));
 
 let processRecord;

@@ -6,7 +6,7 @@ function start(path) {
       const status=document.getElementById('load-status');
       if(!status.classList.contains('error')){status.hidden=false;status.textContent='Loading saved evidence…';}
     }
-    const version=path==='./workflow.js'?'20261108':'20261107-ai1';
+    const version=path==='./workflow.js'?'20261108':'round3';
     started.set(path, import(path+'?v='+version).catch(() => {
       started.delete(path);
       const status=document.getElementById('load-status');
@@ -17,7 +17,7 @@ function start(path) {
 }
 function activate() {
   const chapter=document.body.dataset.activeChapter;
-  if (!chapter || chapter==='cover'||chapter==='overview'||chapter.startsWith('film-')||['diagram','object'].includes(document.body.dataset.chapterView)) return;
+  if (!chapter || chapter==='cover'||['overview','design','allocation','feedback'].includes(chapter)||chapter.startsWith('film-')||['diagram','object'].includes(document.body.dataset.chapterView)) return;
   if(chapter==='materials'&&!document.getElementById('material-tools').open) return;
   if(chapter==='algorithm'&&!document.getElementById('method-tools').open) return;
   start('./workflow.js');

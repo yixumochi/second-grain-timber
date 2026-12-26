@@ -1,0 +1,131 @@
+/* Keep long chapter names reachable on narrow screens and in full-height drawings. */
+body > nav.chapter-nav {
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: clamp(18px, 2vw, 36px);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+}
+body > nav.chapter-nav a {
+  flex: 0 0 auto;
+  max-width: none;
+  white-space: nowrap;
+  font-size: clamp(12px, 1vw, 15px);
+}
+main > div > .sg {
+  padding-block: clamp(28px, 4vw, 62px);
+  --gap: clamp(20px, 2.6vw, 44px);
+  overflow-wrap: anywhere;
+}
+.sg .sg-label {
+  display: block;
+  margin: 0 0 14px;
+  color: var(--portfolio-blue);
+  font: 600 12px/1.4 Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .095em;
+}
+.sg :is(h1,h2,h3,p) { margin: 0; }
+.sg p { font-size: clamp(16px, 1.18vw, 19px); line-height: 1.55; max-width: 74ch; }
+.sg p + p, .sg :is(h2,h3) + p { margin-top: 12px; }
+.sg .sg-small { color: var(--muted); font-size: 14px; }
+.sg h1 { color: var(--portfolio-blue); font-size: clamp(38px, 5vw, 76px); line-height: 1; letter-spacing: -.045em; }
+.sg h2 { font-size: clamp(26px, 2.45vw, 40px); line-height: 1.1; max-width: 32ch; }
+.sg h3 { font-size: 19px; }
+.sg-lead, .sg-grid, .sg-pair, .sg-strip {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  margin-bottom: var(--gap);
+}
+.sg-lead { grid-template-columns: 1.25fr 1fr; align-items: end; }
+.sg-grid, .sg-strip { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.sg-grid img, .sg-detail img { display: block; width: 100%; height: auto; }
+.sg-grid img { aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 18px; }
+#cases .sg-grid img { object-fit: contain; background: white; }
+.sg-grid article > a:first-child { display: block; text-decoration: none; }
+.sg-grid article > a:hover h2 { text-decoration: underline; text-underline-offset: .15em; }
+.sg-grid h2 { font-size: clamp(23px, 2.1vw, 34px); color: var(--portfolio-blue); }
+.sg-grid p { margin-top: 12px; font-size: 16px; }
+.sg-notes, .sg-strip, .sg-pair, .sg > .sg-label:not(:first-child) {
+  border-top: 1px solid var(--portfolio-blue);
+  padding-top: 22px;
+  margin-top: var(--gap);
+}
+.sg-detail .sg-pair { margin-block: 0; align-items: center; }
+.sg .sg-link { display: inline-block; margin: 16px 22px 0 0; font-size: 15px; color: var(--portfolio-blue); text-decoration: underline; }
+.sg-table { margin-block: var(--gap); overflow-x: auto; }
+.sg-table table { width: 100%; min-width: 0; font-size: clamp(14px, 1.2vw, 18px); font-variant-numeric: tabular-nums; }
+.sg-table :is(th,td) { background: none; color: var(--ink); text-align: right; white-space: nowrap; border: none; border-bottom: 1px solid var(--line); padding: 10px 12px; }
+.sg-table th:first-child { text-align: left; padding-left: 0; white-space: normal; min-width: 11em; }
+.sg-table thead th { color: var(--portfolio-blue); border-color: currentColor; }
+.sg-strip strong, .sg-plots strong { display: block; color: var(--portfolio-blue); font-size: clamp(20px,1.65vw,26px); margin-block: 12px; }
+.sg-plots strong { font-weight: 400; font-size: clamp(42px,5vw,76px); letter-spacing: -.04em; }
+.sg-plots i { display: block; width: var(--w); height: 12px; margin: 6px 0 14px; background: var(--muted); }
+.sg-plots i:last-child { background: var(--portfolio-blue); }
+main > div > .film-player { scroll-margin-top: 68px; }
+.film-player h2 { margin: 0 0 14px; }
+@media(max-width: 840px) {
+  .sg-lead, .sg-grid, .sg-pair, .sg-strip { grid-template-columns: minmax(0,1fr); }
+  .sg-grid article + article { margin-top: 12px; }
+  .sg h1 { max-width: 18ch; }
+  .sg-table :is(td,th) { padding: 8px 6px; font-size: 13px; }
+  .sg-table th:first-child { min-width: 8em; }
+  .sg-table thead th { white-space: normal; }
+}
+
+/* Keep native fragment scrolling clear of the masthead on direct visits. */
+main > [data-chapter] { scroll-margin-top: 120px; }
+@media (min-width: 1000px) and (max-height: 940px) {
+  #overview .sg, #cases .sg { padding-top: 2.6vh; }
+  :is(#overview,#cases) .sg-lead { margin-bottom: 2.6vh; }
+  :is(#overview,#cases) .sg-lead h1 { font-size: min(4.7vw,7vh); }
+  :is(#overview,#cases) .sg-grid img { height: 28vh; margin-bottom: 12px; }
+  :is(#overview,#cases) .sg-label { margin-bottom: 8px; }
+  :is(#overview,#cases) .sg-grid p { line-height: 1.4; margin-top: 8px; }
+}
+.evidence-plate-tools .sg-qa { margin-right: auto; text-decoration: none; font-weight: 600; }
+@media (min-width: 701px) {
+  main > div > .evidence-plate:not([hidden]) { grid-template-rows: auto minmax(0,1fr); }
+  .evidence-plate-tools {
+    position: static;
+    grid-row: 1;
+    padding: 0 var(--gutter);
+    height: auto;
+    border-bottom: 1px solid var(--line);
+    gap: 0 18px;
+  }
+  .evidence-plate-tools a { color: var(--portfolio-blue); }
+  .evidence-plate-tools a:focus-visible { outline-color: var(--portfolio-blue); }
+}
+@media (max-width: 700px) {
+  .sg-table table { min-width: 490px; }
+  .sg-table { overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+  .sg-table th:first-child { position: sticky; left: 0; background: var(--paper); max-width: 11em; }
+  .evidence-plate-tools { justify-content: space-between; gap: 4px 8px; }
+  .evidence-plate-tools a, .evidence-plate-tools button { font-size: 13px; }
+  .evidence-plate-tools .sg-qa { flex-basis: 100%; }
+  #material-workflow .evidence-plate-sheet > :is(img,.evidence-hotspot) { display: none; }
+  #material-workflow .wide-evidence-plate { display: block; width: 100%; height: auto; }
+  #material-workflow .wide-evidence-hit { fill: transparent; }
+  #material-workflow .wide-evidence-badge { fill: var(--paper); }
+  #material-workflow .wide-evidence-arrow { fill: var(--portfolio-blue); }
+  .evidence-plate-scroll.is-enlarged { overflow: auto; max-height: 62svh; }
+  .is-enlarged .evidence-plate-sheet { min-width: 1300px; }
+  #material-ai-diagram.is-enlarged .evidence-plate-sheet { min-width: 1700px; }
+}
+#inventory-qa { width: calc(100% - 2 * var(--gutter)); max-width: 1360px; margin: auto; padding: 24px 0 40px; }
+#inventory-qa .section-heading { margin-bottom: 20px; }
+@media (max-width: 700px) {
+  #inventory-qa .inventory-matrix > div {
+    display: grid;
+    grid-template: auto auto / 1fr 1fr;
+    grid-auto-flow: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    padding: 16px 8px;
+  }
+  #inventory-qa .inventory-matrix span { font-size: 12px; }
+}
