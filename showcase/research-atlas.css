@@ -43,7 +43,10 @@ main > div > .sg {
 .sg-grid, .sg-strip { grid-template-columns: repeat(3,minmax(0,1fr)); }
 .sg-grid img, .sg-detail img { display: block; width: 100%; height: auto; }
 .sg-grid img { aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 18px; }
-#cases .sg-grid img { height: auto; }
+#cases .sg-grid img { height: auto; aspect-ratio: 18 / 11; object-fit: contain; margin-bottom: 6px; }
+#cases .sg-drawing { cursor: zoom-in; color: var(--portfolio-blue); font-size: 14px; }
+#cases .sg-drawing:is(:hover,:focus-visible) span { text-decoration: underline; }
+#cases .sg-case-link { display: block; margin-top: 20px; text-decoration: none; }
 .sg-grid article > a:first-child { display: block; text-decoration: none; }
 .sg-grid article > a:hover h2 { text-decoration: underline; text-underline-offset: .15em; }
 .sg-grid h2 { font-size: clamp(23px, 2.1vw, 34px); color: var(--portfolio-blue); }
