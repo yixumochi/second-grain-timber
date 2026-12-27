@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="../assets/blueprint.css?v=20261108-films">
 <link rel="stylesheet" href="object-stage.css?v=20261108-tabs">
 <script type="module" src="object-stage.js?v=round3"></script>
-<link rel="stylesheet" href="research-atlas.css?v=8">
+<link rel="stylesheet" href="research-atlas.css?v=9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to research</a>
@@ -80,8 +80,8 @@
 </div>
 <div class="sg-grid sg-notes">
 <article><a href="#feedback">
-<h2>10 mm overrun ↗</h2></a>
-<p>One rail moves to another bar. Fourteen assignments stay in place. What happens to the structural results?</p>
+<h2>What if the timber is too short? ↗</h2></a>
+<p>A planned cut falls 10 mm beyond the end of a board. One rail moves to an offcut and 14 of 15 assignments stay in place.</p>
 </article>
 <article><a href="#design">
 <h2>81 matched spans ↗</h2></a>
@@ -986,25 +986,61 @@
 <section class="sg">
 <p class="sg-label">04 / Adaptive feedback</p>
 <header class="sg-lead">
-<h1>One rail no longer fits. What changes?</h1>
-<p>In a controlled replay of an earlier shelter study, shortening a stock bar moves its end 10 mm inside a planned cut. The repair keeps 14 of 15 assignments and moves one rail to an offcut.</p>
+<h1>What if the timber is too short?</h1>
+<p>In a simulated stock change, one board becomes too short for a 900 mm rail. Can we find another piece without disturbing the other 14 assignments?</p>
 </header>
-<div class="sg-strip">
-<div><span class="sg-label">01 / Planned rail on 119600_001</span><strong>3,168.278 → 4,068.278 mm</strong>
-<p>900 mm in a 4,267.2 mm bar.</p>
+<div class="cut-study">
+<article>
+<span class="sg-label">Step 01 / Original plan</span>
+<h3>Cut a 900 mm rail</h3>
+<svg viewBox="0 0 340 158" aria-hidden="true" focusable="false">
+
+<text x="8" y="23">Board 119600_001</text>
+<rect class="wood" x="8" y="62" width="324" height="35"/>
+<rect class="cut" x="248.57" y="62" width="68.34" height="35"/>
+<path class="dim" d="M248.57 59V38m0 7H316.91m0 -7V59M8 103v16m0 -7H332m0 -7v14"/>
+<text class="key" x="282.7" y="32" text-anchor="middle">900</text>
+<text x="170" y="140" text-anchor="middle">4,267.2 mm</text>
+</svg>
+<p>The blue rail starts at 3,168.278 mm and ends at 4,068.278 mm. It fits the original board.</p>
+</article>
+<article>
+<span class="sg-label">Step 02 / Shortfall</span>
+<h3>The board falls 10 mm short</h3>
+<svg viewBox="0 0 340 158" aria-hidden="true" focusable="false">
+
+<defs><pattern id="gap-stripes" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#b05332" stroke-width="2"/></pattern></defs>
+<text x="8" y="23">Cut end · enlarged</text>
+<path class="cut" d="M12 62H225V97H12L20 80Z"/>
+<rect x="225" y="62" width="60" height="35" fill="url(#gap-stripes)" stroke="#b05332"/>
+<path class="dim" d="M225 100V38m0 7H285m0 -7V100M225 97V124H8M285 97V152H8"/>
+<text x="255" y="32" class="key" text-anchor="middle">10 mm</text>
+<text x="8" y="119">New end · 4,058.278 mm</text>
+<text x="8" y="147">Planned cut · 4,068.278 mm</text>
+</svg>
+<p>The simulation removes 208.922 mm from the board. The hatched gap shows the 10 mm still needed to finish the rail.</p>
+</article>
+<article>
+<span class="sg-label">Step 03 / Reassignment</span>
+<h3>Use a different offcut</h3>
+<svg viewBox="0 0 340 158" aria-hidden="true" focusable="false">
+
+<text x="8" y="23">Offcut 119270_009</text>
+<rect x="8" y="48" width="324" height="32" class="cut"/>
+<text x="170" y="70" text-anchor="middle" fill="white" style="fill:white">0 → 900 mm</text>
+<path class="dim" d="M8 42V86M332 42V86"/>
+<path stroke="#93a49e" stroke-width="14" stroke-dasharray="15 7" d="M8 108H316"/>
+<path class="dim" style="stroke-width:14" d="M316 108H331"/>
+<text x="8" y="144">14 unchanged</text><text class="key" x="332" y="144" text-anchor="end">1 moved</text>
+</svg>
+<p>The allocator locks completed cuts and checks leftovers first. It finds 900 mm on another bar and flags the old structural result for review.</p>
+</article>
 </div>
-<div><span class="sg-label">02 / Revised stock end</span><strong>4,058.278 mm</strong>
-<p>208.922 mm removed. The rail projects 10 mm past the new end.</p>
-</div>
-<div><span class="sg-label">03 / Offcut on 119270_009</span><strong>0 → 900 mm</strong>
-<p>One new assignment. The structural result must be recomputed.</p>
-</div>
-</div>
-<p>The replay locks completed cuts and searches residual stock first. It withholds the old analysis after reassignment. This deterministic repair uses a simulated stock change in an earlier revision, separate from photo screening and the three final MILP allocations.</p>
+<p class="sg-small">Controlled replay of an earlier shelter design · Each panel has its own scale. The three final designs below are independent studies.</p>
 <a class="sg-link" href="https://github.com/yixumochi/second-grain-reproduce/blob/main/docs/engineering-validation.md">Inspect replay checks ↗</a>
 <p class="sg-label">Independent check / Archived Karamba models</p>
-<h2>Global movement hides a local change</h2>
-<p>The replacement keeps the centreline while the section changes from 95.25 × 146.05 to 19.05 × 88.9 mm. Self-weight changes too. The two measures below use different reference frames.</p>
+<h2>Does the replacement behave the same way?</h2>
+<p>The rail stays in the same place, but its section changes from 95.25 × 146.05 to 19.05 × 88.9 mm. Under self-weight, peak movement across the structure barely changes while the rail bends more between its ends.</p>
 <div class="sg-pair sg-plots">
 <div>
 <h3>Global peak displacement</h3><strong>−0.52%</strong>
@@ -1019,7 +1055,53 @@
 </div>
 <p class="sg-small">Dead load · 21 samples per element · independent scales from zero. The local measure subtracts motion of the line between the member ends. Its small starting value magnifies the percentage. These results leave acceptance of the replacement open.</p>
 <a class="sg-link" href="https://github.com/yixumochi/second-grain-reproduce/blob/main/baseline/karamba-comparison/RESULTS.md">Read the archived comparison ↗</a>
-<a class="sg-link" href="#cases">Explore the three applications ↗</a>
+<p class="sg-label">Three applications / Design decisions</p>
+<h2>What can change when stock is limited?</h2>
+<p>The replay moved one cut. In the final designs, available stock also shaped where parts meet, how far apart they sit and how the roof is laid out.</p>
+<div class="cut-study">
+<article>
+<span class="sg-label">Case 01 / Timber Shelter</span>
+<h3>Split a deck member</h3>
+<svg viewBox="0 0 340 158" aria-hidden="true" focusable="false">
+
+<text x="8" y="24">DECK_001 · three pieces</text>
+<rect x="8" y="60" width="324" height="34" class="wood"/>
+<rect x="127.88" y="60" width="84.24" height="34" fill="#adc4bb"/>
+<path class="dim" d="M127.88 50V101M212.12 50V101M8 104v15m0 -8H332m0 -7v15"/>
+<text x="68" y="48" text-anchor="middle">469.9</text><text x="170" y="48" text-anchor="middle">330.2</text><text x="272" y="48" text-anchor="middle">469.9</text>
+<text x="170" y="139" class="key" text-anchor="middle">1,270 mm</text>
+</svg>
+<p>Three bars supply one 1,270 mm deck member. The two blue lines mark seams. Across the shelter, 155 parts form 125 members.</p>
+<a class="sg-link" href="#case1">Explore the shelter ↗</a></article>
+<article>
+<span class="sg-label">Case 02 / Contour Bench</span>
+<h3>Increase the spacing</h3>
+<svg viewBox="0 0 340 158" aria-hidden="true" focusable="false">
+
+<text x="8" y="24">Thin section · 45.6 mm pitch</text>
+<path stroke="#a38a6c" stroke-width="25" stroke-dasharray="1.2195 1.2195" d="M8 49H201.76"/>
+<text x="210" y="54">3.623 m</text>
+<text x="8" y="94">Available section · 76.2 mm pitch</text>
+<path stroke="currentColor" class="key" stroke-width="25" stroke-dasharray="2.0377 2.0377" d="M8 118H332"/>
+<text x="332" y="151" text-anchor="end" class="key">6.058 m</text>
+</svg>
+<p>Thin stock could supply at most 408 of 716 strips. A thicker section spreads the 80 stations farther apart while preserving all 1,264 contact pairs.</p>
+<a class="sg-link" href="#case2">Explore the bench ↗</a></article>
+<article>
+<span class="sg-label">Case 03 / Open Pavilion</span>
+<h3>Set the roof rhythm</h3>
+<svg viewBox="0 0 340 158" aria-hidden="true" focusable="false">
+
+<text x="8" y="23">2,438.4 mm stock</text>
+<rect class="wood" x="8" y="34" width="324" height="15"/>
+<path class="dim" d="M8 56V112M114.3 56V112M220.6 56V112M326.9 56V112M8 105H326.9"/>
+<path d="M8 57H326.9" stroke="#242821" stroke-width="4"/>
+<g text-anchor="middle"><text x="61" y="86">800</text><text x="167" y="86">800</text><text x="274" y="86">800</text>
+<text x="167" y="139" class="key">One bay · 2,400 mm</text></g>
+</svg>
+<p>A 2,438.4 mm board sets the 2,400 mm bay and three 800 mm intervals. Each rafter needs a 1,755.6 mm blank including angled ends and trim.</p>
+<a class="sg-link" href="#case3">Explore the pavilion ↗</a></article>
+</div>
 </section></div>
 <div data-chapter="cases" id="cases" hidden>
 <section class="sg">

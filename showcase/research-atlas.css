@@ -187,3 +187,16 @@ body .mast > .archive-link { max-width: none; }
   body .mast > .archive-link { max-width: 92px; }
   .footer { display: flex; flex-wrap: wrap; gap: 14px; }
 }
+
+/* Cutting replay and case comparisons */
+.cut-study { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gap); margin-block:var(--gap); }
+.cut-study article { border-top:1px solid var(--portfolio-blue); padding-top:18px; display:flex; flex-direction:column; }
+.cut-study svg { display:block; width:100%; height:auto; margin:12px 0; font:15px Arial,sans-serif; fill:var(--ink); }
+.cut-study .wood { fill:#e3c9a6; stroke:#625542; }
+.cut-study .cut,.cut-study .key { color:var(--portfolio-blue); fill:var(--portfolio-blue); font-weight:600; }
+.cut-study .dim { stroke:var(--portfolio-blue); stroke-width:1.4; fill:none; }
+.cut-study p { flex:1; }
+@media(max-width:960px) {
+  .cut-study { grid-template-columns:1fr; }
+  .cut-study svg { max-width:460px; align-self:center; }
+}
