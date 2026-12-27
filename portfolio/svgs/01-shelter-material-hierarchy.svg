@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" width="1800" height="1100" font-family="Arial, Helvetica, sans-serif">
-  <title>01 · Material Hierarchy — Timber Shelter</title>
+  <title>01 · Material Allocation — Timber Shelter</title>
   <desc>30 recorded seam locations derived from adjacent part intervals; 2 cladding seams (CLADDING_NORTH_001, CLADDING_EAST_001) lack explicit host_ids in analysis and are not claimed as verified physical connections.</desc>
   <g id="layer-paper">
     <rect x="0" y="0" width="1800" height="1100" fill="#faf9f4" />
@@ -792,151 +792,151 @@
   <g id="layer-seams">
     <g id="seam-CLADDING_EAST_001-111582_001-P01">
       <title>CLADDING_EAST_001 / 635 mm</title>
-      <circle cx="1309.484" cy="709.364" r="4.5" fill="#faf9f4" stroke="#0033ff" stroke-width="2" />
+      <circle cx="1309.484" cy="709.364" r="3.825" fill="#faf9f4" stroke="#0033ff" stroke-width="1.7" />
     </g>
     <g id="seam-CLADDING_EAST_002-111576_004-P01">
       <title>CLADDING_EAST_002 / 635 mm</title>
-      <circle cx="1309.484" cy="695.238" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="695.238" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="695.238" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="695.238" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_003-111576_006-P01">
       <title>CLADDING_EAST_003 / 635 mm</title>
-      <circle cx="1309.484" cy="681.113" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="681.113" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="681.113" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="681.113" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_004-111576_008-P01">
       <title>CLADDING_EAST_004 / 635 mm</title>
-      <circle cx="1309.484" cy="666.987" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="666.987" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="666.987" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="666.987" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_005-111576_010-P01">
       <title>CLADDING_EAST_005 / 635 mm</title>
-      <circle cx="1309.484" cy="652.861" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="652.861" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="652.861" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="652.861" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_006-111576_012-P01">
       <title>CLADDING_EAST_006 / 635 mm</title>
-      <circle cx="1309.484" cy="638.736" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="638.736" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="638.736" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="638.736" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_007-111576_014-P01">
       <title>CLADDING_EAST_007 / 635 mm</title>
-      <circle cx="1309.484" cy="624.61" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="624.61" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="624.61" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="624.61" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_008-111576_016-P01">
       <title>CLADDING_EAST_008 / 635 mm</title>
-      <circle cx="1309.484" cy="610.484" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="610.484" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="610.484" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="610.484" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_009-111576_018-P01">
       <title>CLADDING_EAST_009 / 635 mm</title>
-      <circle cx="1309.484" cy="596.359" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="596.359" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="596.359" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="596.359" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_010-111576_020-P01">
       <title>CLADDING_EAST_010 / 635 mm</title>
-      <circle cx="1309.484" cy="582.233" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="582.233" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="582.233" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="582.233" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_011-111576_022-P01">
       <title>CLADDING_EAST_011 / 635 mm</title>
-      <circle cx="1309.484" cy="568.107" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="568.107" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="568.107" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="568.107" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_012-111576_024-P01">
       <title>CLADDING_EAST_012 / 635 mm</title>
-      <circle cx="1309.484" cy="553.982" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="553.982" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="553.982" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="553.982" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_013-111576_026-P01">
       <title>CLADDING_EAST_013 / 635 mm</title>
-      <circle cx="1309.484" cy="539.856" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="539.856" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="539.856" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="539.856" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_014-111576_028-P01">
       <title>CLADDING_EAST_014 / 635 mm</title>
-      <circle cx="1309.484" cy="525.73" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="525.73" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="525.73" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="525.73" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_015-111576_030-P01">
       <title>CLADDING_EAST_015 / 635 mm</title>
-      <circle cx="1309.484" cy="511.605" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="511.605" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="511.605" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="511.605" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_016-111576_032-P01">
       <title>CLADDING_EAST_016 / 635 mm</title>
-      <circle cx="1309.484" cy="497.479" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="497.479" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="497.479" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="497.479" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_017-111576_034-P01">
       <title>CLADDING_EAST_017 / 635 mm</title>
-      <circle cx="1309.484" cy="483.353" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="483.353" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="483.353" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="483.353" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_018-111576_036-P01">
       <title>CLADDING_EAST_018 / 635 mm</title>
-      <circle cx="1309.484" cy="469.228" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="469.228" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="469.228" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="469.228" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_EAST_019-111576_038-P01">
       <title>CLADDING_EAST_019 / 635 mm</title>
-      <circle cx="1309.484" cy="455.102" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1309.484" cy="455.102" r="3.5" fill="#0033ff" />
+      <circle cx="1309.484" cy="455.102" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1309.484" cy="455.102" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_NORTH_001-111576_040-P01">
       <title>CLADDING_NORTH_001 / 1180 mm</title>
-      <circle cx="1537.054" cy="700.624" r="4.5" fill="#faf9f4" stroke="#0033ff" stroke-width="2" />
+      <circle cx="1537.054" cy="700.624" r="3.825" fill="#faf9f4" stroke="#0033ff" stroke-width="1.7" />
     </g>
     <g id="seam-CLADDING_NORTH_002-111576_042-P01">
       <title>CLADDING_NORTH_002 / 1180 mm</title>
-      <circle cx="1537.054" cy="686.498" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1537.054" cy="686.498" r="3.5" fill="#0033ff" />
+      <circle cx="1537.054" cy="686.498" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1537.054" cy="686.498" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-CLADDING_NORTH_003-111576_044-P01">
       <title>CLADDING_NORTH_003 / 1180 mm</title>
-      <circle cx="1537.054" cy="672.373" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1537.054" cy="672.373" r="3.5" fill="#0033ff" />
+      <circle cx="1537.054" cy="672.373" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1537.054" cy="672.373" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-DECK_001-76875_001-P01">
       <title>DECK_001 / 469.9 mm</title>
-      <circle cx="1590.14" cy="737.431" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1590.14" cy="737.431" r="3.5" fill="#0033ff" />
+      <circle cx="1590.14" cy="737.431" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1590.14" cy="737.431" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-DECK_001-119930_001-P01">
       <title>DECK_001 / 800.1 mm</title>
-      <circle cx="1621.737" cy="749.69" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1621.737" cy="749.69" r="3.5" fill="#0033ff" />
+      <circle cx="1621.737" cy="749.69" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1621.737" cy="749.69" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-DECK_002-78284_002-P01">
       <title>DECK_002 / 469.9 mm</title>
-      <circle cx="1563.829" cy="743.228" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1563.829" cy="743.228" r="3.5" fill="#0033ff" />
+      <circle cx="1563.829" cy="743.228" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1563.829" cy="743.228" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-DECK_002-119928_001-P01">
       <title>DECK_002 / 800.1 mm</title>
-      <circle cx="1595.426" cy="755.487" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1595.426" cy="755.487" r="3.5" fill="#0033ff" />
+      <circle cx="1595.426" cy="755.487" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1595.426" cy="755.487" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-DECK_003-117803_003-P02">
       <title>DECK_003 / 469.9 mm</title>
-      <circle cx="1537.519" cy="749.024" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1537.519" cy="749.024" r="3.5" fill="#0033ff" />
+      <circle cx="1537.519" cy="749.024" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1537.519" cy="749.024" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-DECK_003-117803_001-P01">
       <title>DECK_003 / 800.1 mm</title>
-      <circle cx="1569.115" cy="761.284" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1569.115" cy="761.284" r="3.5" fill="#0033ff" />
+      <circle cx="1569.115" cy="761.284" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1569.115" cy="761.284" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-DECK_004-117803_003-P04">
       <title>DECK_004 / 469.9 mm</title>
-      <circle cx="1511.208" cy="754.821" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1511.208" cy="754.821" r="3.5" fill="#0033ff" />
+      <circle cx="1511.208" cy="754.821" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1511.208" cy="754.821" r="2.975" fill="#0033ff" />
     </g>
     <g id="seam-DECK_004-117803_002-P01">
       <title>DECK_004 / 800.1 mm</title>
-      <circle cx="1542.804" cy="767.08" r="4.5" fill="#faf9f4" stroke="#faf9f4" stroke-width="2" />
-      <circle cx="1542.804" cy="767.08" r="3.5" fill="#0033ff" />
+      <circle cx="1542.804" cy="767.08" r="3.825" fill="#faf9f4" stroke="#faf9f4" stroke-width="1.7" />
+      <circle cx="1542.804" cy="767.08" r="2.975" fill="#0033ff" />
     </g>
   </g>
   <g id="layer-dimensions">
@@ -946,9 +946,9 @@
     <line x1="808.922" y1="608.588" x2="1379.922" y2="608.588" stroke="#a3ada6" stroke-width="1" stroke-dasharray="5 7" />
   </g>
   <g id="layer-annotations">
-    <text x="62" y="50" fill="#0033ff" font-size="16" text-anchor="start" font-weight="700" letter-spacing="1.7">SECOND GRAIN     /     FORM FOLLOWS AVAILABILITY</text>
+    <text x="62" y="50" fill="#0033ff" font-size="16" text-anchor="start" font-weight="700" letter-spacing="1.7">MODE 01 / STOCK AS A RESOURCE · COMPONENT</text>
     <text x="1738" y="50" fill="#505d58" font-size="16" text-anchor="end" font-weight="700" letter-spacing="1">EXPLODED AXONOMETRIC     /     mm</text>
-    <text x="60" y="120" fill="#1c2420" font-size="50" text-anchor="start" font-weight="400" letter-spacing="0">01 · Material Hierarchy — Timber Shelter</text>
+    <text x="60" y="120" fill="#1c2420" font-size="50" text-anchor="start" font-weight="400" letter-spacing="0">01 · Material Allocation — Timber Shelter</text>
     <line x1="62" y1="152" x2="1738" y2="152" stroke="#1c2420" stroke-width="1.6" />
     <rect x="62" y="195" width="17" height="17" fill="#d4b590" />
     <text x="91" y="210" fill="#0033ff" font-size="16" text-anchor="start" font-weight="700" letter-spacing="1.3">01   /   19 PARTS</text>
@@ -961,9 +961,15 @@
     <text x="1204" y="252" fill="#1c2420" font-size="30" text-anchor="start" font-weight="400" letter-spacing="0">Enclosure &amp; Deck</text>
   </g>
   <g id="layer-legend">
-    <line x1="62" y1="1004" x2="1738" y2="1004" stroke="#1c2420" stroke-width="1.3" />
-    <text x="62" y="1047" fill="#505d58" font-size="17" text-anchor="start" font-weight="400" letter-spacing="0">30 recorded seam locations derived from adjacent part intervals; 2 cladding seams (CLADDING_NORTH_001, CLADDING_EAST_001) <tspan x="62" dy="24">lack explicit host_ids in analysis and are not claimed as verified physical connections.</tspan>
-    </text>
+    <g id="mode-comparison">
+      <line x1="62" y1="990" x2="1738" y2="990" stroke="#1c2420" stroke-width="1.3" />
+      <text x="62" y="1014" fill="#1c2420" font-size="15" text-anchor="start" font-weight="700" letter-spacing="1.6">RETAINED</text>
+      <text x="62" y="1042" fill="#1c2420" font-size="22" text-anchor="start" font-weight="400" letter-spacing="0">Fixed design envelope (2.36 × 1.27 × 2.05 m)</text>
+      <text x="820" y="1014" fill="#0033ff" font-size="15" text-anchor="start" font-weight="700" letter-spacing="1.6">STOCK-DRIVEN</text>
+      <text x="820" y="1042" fill="#0033ff" font-size="22" text-anchor="start" font-weight="400" letter-spacing="0">Mixed-section allocation and 30 seams keep the envelope unchanged.</text>
+      <line x1="62" y1="1057" x2="1738" y2="1057" stroke="#b8c1bb" stroke-width="1" />
+    </g>
+    <text x="62" y="1083" fill="#505d58" font-size="15.5" text-anchor="start" font-weight="400" letter-spacing="0">30 recorded seam locations derived from adjacent part intervals; 2 cladding seams (CLADDING_NORTH_001, CLADDING_EAST_001) lack explicit host_ids in analysis and are not claimed as verified physical connections.</text>
     <line x1="62" y1="847" x2="594" y2="847" stroke="#b8c1bb" stroke-width="1" />
     <text x="62" y="881" fill="#505d58" font-size="18" text-anchor="start" font-weight="400" letter-spacing="0">4 posts   /   4 primary beams</text>
     <text x="62" y="911" fill="#505d58" font-size="18" text-anchor="start" font-weight="400" letter-spacing="0">8 secondary members   /   3 braces</text>
@@ -973,7 +979,7 @@
     <line x1="1204" y1="847" x2="1736" y2="847" stroke="#b8c1bb" stroke-width="1" />
     <text x="1204" y="881" fill="#505d58" font-size="18" text-anchor="start" font-weight="400" letter-spacing="0">91 cladding boards   /   5 roof boards   /   20 deck parts</text>
     <text x="1204" y="911" fill="#0033ff" font-size="18" text-anchor="start" font-weight="400" letter-spacing="0">22 cladding seams   /   8 deck seams</text>
-    <text x="62" y="972" fill="#1c2420" font-size="27" text-anchor="start" font-weight="400" letter-spacing="0">87 stock bars → 155 parts / 125 members / 30 recorded seams</text>
-    <text x="1738" y="971" fill="#0033ff" font-size="17" text-anchor="end" font-weight="400" letter-spacing="0">Open rings: the host lists omit the contacting rails.</text>
+    <text x="62" y="964" fill="#1c2420" font-size="27" text-anchor="start" font-weight="400" letter-spacing="0">87 stock bars → 155 parts / 125 members / 30 recorded seams</text>
+    <text x="1738" y="963" fill="#0033ff" font-size="17" text-anchor="end" font-weight="400" letter-spacing="0">Open rings mark two seams without recorded host IDs.</text>
   </g>
 </svg>

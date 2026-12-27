@@ -65,7 +65,7 @@ def dim(g, x, y, a, label, size=17):
 
 
 class Plate:
-    def __init__(self, title, note, mode):
+    def __init__(self, title, note, mode, eyebrow, retained, driven):
         self.root = ET.Element('svg', {'xmlns':'http://www.w3.org/2000/svg',
             'viewBox':'0 0 1800 1100', 'width':'1800', 'height':'1100',
             'font-family':'Arial, Helvetica, sans-serif'})
@@ -75,17 +75,18 @@ class Plate:
             setattr(self, name, group(self.root, 'layer-'+name))
         rect(self.paper, 0, 0, 1800, 1100, PAPER)
         a = self.annotations
-        text(a, 62, 50, 'SECOND GRAIN     /     FORM FOLLOWS AVAILABILITY', 16, BLUE, True, tracking=1.7)
+        text(a, 62, 50, eyebrow, 16, BLUE, True, tracking=1.7)
         text(a, 1738, 50, mode+'     /     mm', 16, GREY, True, 'end', 1)
         text(a, 60, 120, title, 50)
         line(a, 62, 152, 1738, 152, INK, 1.6)
-        line(self.legend, 62, 1004, 1738, 1004, INK, 1.3)
-        # Keep the complete note as one editable text object.
-        t = text(self.legend, 62, 1047, note, 17, GREY)
-        if len(note) > 150:
-            split = note.index('lack explicit')
-            t.text = note[:split]
-            tag(t, 'tspan', x=62, dy=24).text = note[split:]
+        contrast = group(self.legend, 'mode-comparison')
+        line(contrast, 62, 990, 1738, 990, INK, 1.3)
+        for x, label, copy, color in [(62, 'RETAINED', retained, INK),
+                                        (820, 'STOCK-DRIVEN', driven, BLUE)]:
+            text(contrast, x, 1014, label, 15, color, True, tracking=1.6)
+            text(contrast, x, 1042, copy, 22, color)
+        line(contrast, 62, 1057, 1738, 1057)
+        text(self.legend, 62, 1083, note, 15.5, GREY)
 
     def save(self, filename):
         ids = [e.get('id') for e in self.root.iter() if e.get('id')]
@@ -166,7 +167,10 @@ def bench():
     check(len(pairs)==audit['retained_contact_count']==audit['original_contact_count']==1264
           and audit['contact_graph_status']=='UNCHANGED', 'Contact graph changed')
     note = 'Working scale: 100 mm/source unit (uncalibrated physical units); contact_graph_status = UNCHANGED.'
-    sheet = Plate('02 · Topology-Preserving Adaptation — Contour Bench',note,'PAIRED AXONOMETRICS')
+    sheet = Plate('02 · Geometric Adaptation — Contour Bench', note, 'PAIRED AXONOMETRICS',
+                  'MODE 02 / STOCK AS A CONSTRAINT · GEOMETRY',
+                  '716 strip identities and 1,264 contact pairs',
+                  'A wider pitch extends the bench from 3.623 m to 6.058 m.')
     a,d,l = sheet.annotations,sheet.dimensions,sheet.legend
     cam = camera(-14,24)
     scale = .204
@@ -188,7 +192,9 @@ def bench():
         y = 238+index*365
         text(a,63,y,('01    /    BEFORE','02    /    AFTER')[index],16,BLUE,True,tracking=1.3)
         text(a,60,y+54,('Thin section','Available stock')[index],34)
-        text(a,63,y+105,'Section',17,GREY)
+        if state == 'before':
+            text(a,63,y+79,'Thin-pool cap: 408 < 716 required',16,GREY)
+        text(a,63,y+110,'Section',17,GREY)
         text(a,63,y+135,' × '.join(f'{v:.1f}' for v in rec['sectionMm'])+' mm',24,INK,True)
         text(a,63,y+174,'Station pitch',17,GREY)
         text(a,63,y+204,f'{pitch:.1f} mm',24,INK,True)
@@ -213,13 +219,13 @@ def bench():
     for rib,((x,y),(u,v)) in marks.items():
         # Link corresponding station labels through the open band between views.
         line(sheet.guides,x,y+151,u,v-155,'#768ed7',1.5,'6 6')
-    text(l,1355,213,'PRESERVED',15,BLUE,True,tracking=1.5)
+    text(l,1355,213,'TOPOLOGY CHECK',15,BLUE,True,tracking=1.5)
     for y,value,label in [(266,'716 / 716','Strip IDs'),(329,'1,264 / 1,264','Contact pairs')]:
         text(l,1354,y,value,34,INK)
         text(l,1356,y+21,label,17,GREY)
     line(l,1355,369,1738,369)
     text(l,1355,395,'80 stations  ·  3 tracked in blue',18,BLUE)
-    text(l,62,962,'The thicker section increases the spacing between stations while preserving the contact graph.',23)
+    text(l,62,962,'At six strips per bar, the 68 thin bars could supply at most 408 strips.',23)
     text(l,1738,962,'Same scale   /   Same camera',17,BLUE,True,'end')
     sheet.save('02-bench-topology-adaptation.svg')
 
@@ -246,7 +252,10 @@ def shelter():
     note = ('30 recorded seam locations derived from adjacent part intervals; 2 cladding seams '
             '(CLADDING_NORTH_001, CLADDING_EAST_001) lack explicit host_ids in analysis '
             'and are not claimed as verified physical connections.')
-    sheet = Plate('01 · Material Hierarchy — Timber Shelter',note,'EXPLODED AXONOMETRIC')
+    sheet = Plate('01 · Material Allocation — Timber Shelter', note, 'EXPLODED AXONOMETRIC',
+                  'MODE 01 / STOCK AS A RESOURCE · COMPONENT',
+                  'Fixed design envelope (2.36 × 1.27 × 2.05 m)',
+                  'Mixed-section allocation and 30 seams keep the envelope unchanged.')
     a,l = sheet.annotations,sheet.legend
     cam = camera(53,17)
     scale = .159
@@ -298,13 +307,13 @@ def shelter():
             mark = group(sheet.seams,'seam-'+name+'-'+str(p['part_id']).replace('::','-'))
             tag(mark,'title').text = f'{name} / {station:g} mm'
             ring = name in ('CLADDING_NORTH_001','CLADDING_EAST_001')
-            tag(mark,'circle',cx=u,cy=v,r=4.5,fill=PAPER,stroke=BLUE if ring else PAPER,stroke_width=2)
+            tag(mark,'circle',cx=u,cy=v,r=3.825,fill=PAPER,stroke=BLUE if ring else PAPER,stroke_width=1.7)
             if not ring:
-                tag(mark,'circle',cx=u,cy=v,r=3.5,fill=BLUE)
+                tag(mark,'circle',cx=u,cy=v,r=2.975,fill=BLUE)
     check(seam_count=={'WALL_CLADDING':22,'DECK':8} and
           allocation['summary']['assumptions']['supported_seams']==30,'Seam counts differ')
-    text(l,62,972,'87 stock bars → 155 parts / 125 members / 30 recorded seams',27)
-    text(l,1738,971,'Open rings: the host lists omit the contacting rails.',17,BLUE,False,'end')
+    text(l,62,964,'87 stock bars → 155 parts / 125 members / 30 recorded seams',27)
+    text(l,1738,963,'Open rings mark two seams without recorded host IDs.',17,BLUE,False,'end')
     sheet.save('01-shelter-material-hierarchy.svg')
 
 
@@ -323,17 +332,20 @@ def pavilion():
     check(len(beams)==4 and all(p['assignment']['source_length_mm']==2438.4 and
           p['installed_axis_length_mm']==2400 for p in beams),'Bay stock changed')
     note = '98 installed parts from 52 stock bars; physical fasteners and foundation anchorage remain unverified.'
-    sheet = Plate('03 · Stock-Driven Modulation — Open Pavilion',note,'SIDE ELEVATION   +   CUTTING DETAIL')
+    sheet = Plate('03 · Architectural Modulation — Open Pavilion', note, 'SIDE ELEVATION   +   CUTTING DETAIL',
+                  'MODE 03 / STOCK AS A DESIGN DRIVER · ARCHITECTURAL SYSTEM',
+                  'Open sides and a gable roof',
+                  '2,438.4 mm boards set the 2,400 mm bays and 800 mm truss pitch.')
     a,d,l = sheet.annotations,sheet.dimensions,sheet.legend
     line(sheet.guides,1166,183,1166,968)
     text(a,62,199,'01    /    LONGITUDINAL ELEVATION',16,BLUE,True,tracking=1.4)
-    text(a,62,242,'Two bays from 2,438.4 mm stock',31)
+    text(a,62,242,'Two equal bays',31)
     scale = .149
     x0,y0 = 174,874
     X = lambda x:x0+scale*x
     Y = lambda z:y0-scale*z
     for i,x in enumerate(ties):
-        line(sheet.guides,X(x),278,X(x),942,'#9daec9',1,'6 6')
+        line(sheet.guides,X(x),278,X(x),920,'#9daec9',1,'6 6')
         text(d,X(x),277,f'{x:,}',15,BLUE,False,'middle')
         if i:
             dim(d,X(ties[i-1]),311,X(x),'800',16)
@@ -344,9 +356,10 @@ def pavilion():
     paint(group(sheet.geometry,'elevation'),scene,cam,scale,(x0,y0),1.05)
     line(d,90,y0,986,y0,INK,1.5)
     for i,x in enumerate(posts):
-        line(d,X(x),y0,X(x),971,BLUE)
+        line(d,X(x),y0,X(x),920 if i==1 else 971,BLUE)
         if i:
             dim(d,X(posts[i-1]),920,X(x),'2,400')
+    text(d,908,913,'← from 2,438.4 mm stock',18,BLUE)
     dim(d,X(0),968,X(4800),'4,800',19)
     for z in ('ridge_center','truss_eave'):
         y = Y(axes[z])
