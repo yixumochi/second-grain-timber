@@ -200,3 +200,8 @@ body .mast > .archive-link { max-width: none; }
   .cut-study { grid-template-columns:1fr; }
   .cut-study svg { max-width:460px; align-self:center; }
 }
+
+#stock-photos { scroll-margin-top: 76px; }
+.stock-photo { display:block; margin-block:16px 0; color:var(--portfolio-blue); font-size:15px; cursor:zoom-in; }
+.stock-photo img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:contain; margin-bottom:8px; }
+@media(max-width:960px) { .stock-photo { width:min(100%,460px); align-self:center; } }
