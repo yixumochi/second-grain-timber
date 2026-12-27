@@ -1,0 +1,460 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" width="1800" height="1100" font-family="Arial, Helvetica, sans-serif">
+  <title>03 · Stock-Driven Modulation — Open Pavilion</title>
+  <desc>98 installed parts from 52 stock bars; physical fasteners and foundation anchorage remain unverified.</desc>
+  <g id="layer-paper">
+    <rect x="0" y="0" width="1800" height="1100" fill="#faf9f4" />
+  </g>
+  <g id="layer-guides">
+    <line x1="1166" y1="183" x2="1166" y2="968" stroke="#b8c1bb" stroke-width="1" />
+    <line x1="174" y1="278" x2="174" y2="942" stroke="#9daec9" stroke-width="1" stroke-dasharray="6 6" />
+    <line x1="293.2" y1="278" x2="293.2" y2="942" stroke="#9daec9" stroke-width="1" stroke-dasharray="6 6" />
+    <line x1="412.4" y1="278" x2="412.4" y2="942" stroke="#9daec9" stroke-width="1" stroke-dasharray="6 6" />
+    <line x1="531.6" y1="278" x2="531.6" y2="942" stroke="#9daec9" stroke-width="1" stroke-dasharray="6 6" />
+    <line x1="650.8" y1="278" x2="650.8" y2="942" stroke="#9daec9" stroke-width="1" stroke-dasharray="6 6" />
+    <line x1="770" y1="278" x2="770" y2="942" stroke="#9daec9" stroke-width="1" stroke-dasharray="6 6" />
+    <line x1="889.2" y1="278" x2="889.2" y2="942" stroke="#9daec9" stroke-width="1" stroke-dasharray="6 6" />
+  </g>
+  <g id="layer-geometry">
+    <g id="elevation">
+      <g id="C3_RAIL_5_1">
+        <polygon points="180.623,465.091 180.623,478.337 299.823,478.337 299.823,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_5_2">
+        <polygon points="299.823,465.091 299.823,478.337 419.023,478.337 419.023,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_5_3">
+        <polygon points="419.023,465.091 419.023,478.337 538.223,478.337 538.223,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_5_4">
+        <polygon points="538.223,465.091 538.223,478.337 657.423,478.337 657.423,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_5_5">
+        <polygon points="657.423,465.091 657.423,478.337 776.623,478.337 776.623,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_5_6">
+        <polygon points="776.623,465.091 776.623,478.337 895.823,478.337 895.823,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_POST_0000_S">
+        <polygon points="167.377,874 180.623,874 180.623,531.3 167.377,531.3" fill="#ccae8a" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_POST_2400_S">
+        <polygon points="524.031,874 539.169,874 539.169,531.3 524.031,531.3" fill="#ccae8a" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_POST_4800_S">
+        <polygon points="883.05,874 895.35,874 895.35,531.3 883.05,531.3" fill="#ccae8a" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_BEAM_S_1">
+        <polygon points="174,501.023 174,531.3 531.6,531.3 531.6,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_BEAM_S_2">
+        <polygon points="531.6,501.023 531.6,531.3 889.2,531.3 889.2,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_0_S_L">
+        <polygon points="174,595.438 174,616.162 248.5,526.523 248.5,505.8" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_2400_S_L">
+        <polygon points="531.6,595.438 531.6,616.162 606.1,526.523 606.1,505.8" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_4800_S_L">
+        <polygon points="889.2,616.162 889.2,595.438 814.7,505.8 814.7,526.523" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_0_S_T">
+        <polygon points="171.162,618.35 176.838,618.35 176.838,498.435 171.162,498.435" fill="#93a7a1" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="171.162,498.435 176.838,498.435 176.838,473.334 171.162,473.334" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_2400_S_T">
+        <polygon points="528.762,618.35 534.438,618.35 534.438,498.435 528.762,498.435" fill="#93a7a1" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="528.762,498.435 534.438,498.435 534.438,473.334 528.762,473.334" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_4800_S_T">
+        <polygon points="886.362,618.35 892.038,618.35 892.038,498.435 886.362,498.435" fill="#93a7a1" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="886.362,498.435 892.038,498.435 892.038,473.334 886.362,473.334" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F01_RAFTER_S">
+        <polygon points="183.462,379.193 177.785,379.193 177.785,513.293 183.462,513.293" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="183.462,379.193 183.462,354.176 177.785,354.176 177.785,379.193" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F02_RAFTER_S">
+        <polygon points="302.661,379.193 296.985,379.193 296.985,513.293 302.661,513.293" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="302.661,379.193 302.661,354.176 296.985,354.176 296.985,379.193" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F03_RAFTER_S">
+        <polygon points="421.861,379.193 416.185,379.193 416.185,513.293 421.861,513.293" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="421.861,379.193 421.861,354.176 416.185,354.176 416.185,379.193" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F04_RAFTER_S">
+        <polygon points="541.062,379.193 535.385,379.193 535.385,513.293 541.062,513.293" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="541.062,379.193 541.062,354.176 535.385,354.176 535.385,379.193" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F05_RAFTER_S">
+        <polygon points="660.261,379.193 654.585,379.193 654.585,513.293 660.261,513.293" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="660.261,379.193 660.261,354.176 654.585,354.176 654.585,379.193" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F06_RAFTER_S">
+        <polygon points="779.462,379.193 773.785,379.193 773.785,513.293 779.462,513.293" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="779.462,379.193 779.462,354.176 773.785,354.176 773.785,379.193" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F07_RAFTER_S">
+        <polygon points="898.661,379.193 892.985,379.193 892.985,513.293 898.661,513.293" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="898.661,379.193 898.661,354.176 892.985,354.176 892.985,379.193" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_4_1">
+        <polygon points="180.623,405.491 180.623,418.737 299.823,418.737 299.823,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_4_2">
+        <polygon points="299.823,405.491 299.823,418.737 419.023,418.737 419.023,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_4_3">
+        <polygon points="419.023,405.491 419.023,418.737 538.223,418.737 538.223,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_4_4">
+        <polygon points="538.223,405.491 538.223,418.737 657.423,418.737 657.423,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_4_5">
+        <polygon points="657.423,405.491 657.423,418.737 776.623,418.737 776.623,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_4_6">
+        <polygon points="776.623,405.491 776.623,418.737 895.823,418.737 895.823,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_ROOF_DIAG_1_S">
+        <polygon points="183.105,360.41 183.105,371.432 302.305,490.632 302.305,479.61" fill="#b3cbc3" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="183.105,371.432 178.141,372.959 297.341,492.159 302.305,490.632" fill="#889a94" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="183.105,371.432 183.105,360.41 178.141,361.938 178.141,372.959" fill="#acc3bc" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_ROOF_DIAG_6_S">
+        <polygon points="779.105,360.41 779.105,371.432 898.305,490.632 898.305,479.61" fill="#b3cbc3" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="779.105,371.432 774.141,372.959 893.341,492.159 898.305,490.632" fill="#889a94" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="779.105,371.432 779.105,360.41 774.141,361.938 774.141,372.959" fill="#acc3bc" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F01_STRUT_S">
+        <polygon points="177.785,477.925 183.462,477.925 183.462,418.325 177.785,418.325" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="183.462,493.845 183.462,477.925 177.785,477.925 177.785,493.845" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F02_STRUT_S">
+        <polygon points="296.985,477.925 302.661,477.925 302.661,418.325 296.985,418.325" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="302.661,493.845 302.661,477.925 296.985,477.925 296.985,493.845" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F03_STRUT_S">
+        <polygon points="416.185,477.925 421.861,477.925 421.861,418.325 416.185,418.325" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="421.861,493.845 421.861,477.925 416.185,477.925 416.185,493.845" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F04_STRUT_S">
+        <polygon points="535.385,477.925 541.062,477.925 541.062,418.325 535.385,418.325" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="541.062,493.845 541.062,477.925 535.385,477.925 535.385,493.845" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F05_STRUT_S">
+        <polygon points="654.585,477.925 660.261,477.925 660.261,418.325 654.585,418.325" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="660.261,493.845 660.261,477.925 654.585,477.925 654.585,493.845" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F06_STRUT_S">
+        <polygon points="773.785,477.925 779.462,477.925 779.462,418.325 773.785,418.325" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="779.462,493.845 779.462,477.925 773.785,477.925 773.785,493.845" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F07_STRUT_S">
+        <polygon points="892.985,477.925 898.661,477.925 898.661,418.325 892.985,418.325" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="898.661,493.845 898.661,477.925 892.985,477.925 892.985,493.845" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F01_TIE">
+        <polygon points="177.785,501.023 177.785,470.746 170.215,470.746 170.215,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F01_KING">
+        <polygon points="177.785,485.885 183.462,485.885 183.462,366.685 177.785,366.685" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F02_TIE">
+        <polygon points="296.985,501.023 296.985,470.746 289.415,470.746 289.415,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F02_KING">
+        <polygon points="296.985,485.885 302.661,485.885 302.661,366.685 296.985,366.685" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F03_TIE">
+        <polygon points="416.185,501.023 416.185,470.746 408.615,470.746 408.615,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F03_KING">
+        <polygon points="416.185,485.885 421.861,485.885 421.861,366.685 416.185,366.685" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F04_TIE">
+        <polygon points="535.385,501.023 535.385,470.746 527.815,470.746 527.815,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F04_KING">
+        <polygon points="535.385,485.885 541.062,485.885 541.062,366.685 535.385,366.685" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F05_TIE">
+        <polygon points="654.585,501.023 654.585,470.746 647.015,470.746 647.015,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F05_KING">
+        <polygon points="654.585,485.885 660.261,485.885 660.261,366.685 654.585,366.685" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F06_TIE">
+        <polygon points="773.785,501.023 773.785,470.746 766.215,470.746 766.215,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F06_KING">
+        <polygon points="773.785,485.885 779.462,485.885 779.462,366.685 773.785,366.685" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F07_TIE">
+        <polygon points="892.985,501.023 892.985,470.746 885.415,470.746 885.415,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F07_KING">
+        <polygon points="892.985,485.885 898.661,485.885 898.661,366.685 892.985,366.685" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_3_1">
+        <polygon points="180.623,343.031 180.623,356.277 299.823,356.277 299.823,343.031" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_3_2">
+        <polygon points="299.823,343.031 299.823,356.277 419.023,356.277 419.023,343.031" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_3_3">
+        <polygon points="419.023,343.031 419.023,356.277 538.223,356.277 538.223,343.031" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_3_4">
+        <polygon points="538.223,343.031 538.223,356.277 657.423,356.277 657.423,343.031" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_3_5">
+        <polygon points="657.423,343.031 657.423,356.277 776.623,356.277 776.623,343.031" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_3_6">
+        <polygon points="776.623,343.031 776.623,356.277 895.823,356.277 895.823,343.031" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F01_STRUT_N">
+        <polygon points="177.785,493.845 183.462,493.845 183.462,434.245 177.785,434.245" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="177.785,434.245 183.462,434.245 183.462,418.325 177.785,418.325" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F02_STRUT_N">
+        <polygon points="296.985,493.845 302.661,493.845 302.661,434.245 296.985,434.245" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="296.985,434.245 302.661,434.245 302.661,418.325 296.985,418.325" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F03_STRUT_N">
+        <polygon points="416.185,493.845 421.861,493.845 421.861,434.245 416.185,434.245" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="416.185,434.245 421.861,434.245 421.861,418.325 416.185,418.325" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F04_STRUT_N">
+        <polygon points="535.385,493.845 541.062,493.845 541.062,434.245 535.385,434.245" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="535.385,434.245 541.062,434.245 541.062,418.325 535.385,418.325" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F05_STRUT_N">
+        <polygon points="654.585,493.845 660.261,493.845 660.261,434.245 654.585,434.245" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="654.585,434.245 660.261,434.245 660.261,418.325 654.585,418.325" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F06_STRUT_N">
+        <polygon points="773.785,493.845 779.462,493.845 779.462,434.245 773.785,434.245" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="773.785,434.245 779.462,434.245 779.462,418.325 773.785,418.325" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F07_STRUT_N">
+        <polygon points="892.985,493.845 898.661,493.845 898.661,434.245 892.985,434.245" fill="#b4a895" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="892.985,434.245 898.661,434.245 898.661,418.325 892.985,418.325" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_ROOF_DIAG_1_N">
+        <polygon points="183.105,481.138 183.105,492.159 302.305,372.959 302.305,361.938" fill="#a2b8b1" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="178.141,479.61 183.105,481.138 302.305,361.938 297.341,360.41" fill="#bbd4cc" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="183.105,492.159 183.105,481.138 178.141,479.61 178.141,490.632" fill="#8ea19b" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_ROOF_DIAG_6_N">
+        <polygon points="779.105,481.138 779.105,492.159 898.305,372.959 898.305,361.938" fill="#a2b8b1" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="774.141,479.61 779.105,481.138 898.305,361.938 893.341,360.41" fill="#bbd4cc" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="779.105,492.159 779.105,481.138 774.141,479.61 774.141,490.632" fill="#8ea19b" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_2_1">
+        <polygon points="180.623,405.491 180.623,418.737 299.823,418.737 299.823,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_2_2">
+        <polygon points="299.823,405.491 299.823,418.737 419.023,418.737 419.023,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_2_3">
+        <polygon points="419.023,405.491 419.023,418.737 538.223,418.737 538.223,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_2_4">
+        <polygon points="538.223,405.491 538.223,418.737 657.423,418.737 657.423,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_2_5">
+        <polygon points="657.423,405.491 657.423,418.737 776.623,418.737 776.623,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_2_6">
+        <polygon points="776.623,405.491 776.623,418.737 895.823,418.737 895.823,405.491" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F01_RAFTER_N">
+        <polygon points="177.785,488.276 183.462,488.276 183.462,354.176 177.785,354.176" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="183.462,513.293 183.462,488.276 177.785,488.276 177.785,513.293" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F02_RAFTER_N">
+        <polygon points="296.985,488.276 302.661,488.276 302.661,354.176 296.985,354.176" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="302.661,513.293 302.661,488.276 296.985,488.276 296.985,513.293" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F03_RAFTER_N">
+        <polygon points="416.185,488.276 421.861,488.276 421.861,354.176 416.185,354.176" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="421.861,513.293 421.861,488.276 416.185,488.276 416.185,513.293" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F04_RAFTER_N">
+        <polygon points="535.385,488.276 541.062,488.276 541.062,354.176 535.385,354.176" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="541.062,513.293 541.062,488.276 535.385,488.276 535.385,513.293" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F05_RAFTER_N">
+        <polygon points="654.585,488.276 660.261,488.276 660.261,354.176 654.585,354.176" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="660.261,513.293 660.261,488.276 654.585,488.276 654.585,513.293" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F06_RAFTER_N">
+        <polygon points="773.785,488.276 779.462,488.276 779.462,354.176 773.785,354.176" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="779.462,513.293 779.462,488.276 773.785,488.276 773.785,513.293" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_F07_RAFTER_N">
+        <polygon points="892.985,488.276 898.661,488.276 898.661,354.176 892.985,354.176" fill="#f9e8ce" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="898.661,513.293 898.661,488.276 892.985,488.276 892.985,513.293" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_0_N_T">
+        <polygon points="171.162,593.25 176.838,593.25 176.838,473.334 171.162,473.334" fill="#b4ccc5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="176.838,618.35 176.838,593.25 171.162,593.25 171.162,618.35" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_2400_N_T">
+        <polygon points="528.762,593.25 534.438,593.25 534.438,473.334 528.762,473.334" fill="#b4ccc5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="534.438,618.35 534.438,593.25 528.762,593.25 528.762,618.35" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_4800_N_T">
+        <polygon points="886.362,593.25 892.038,593.25 892.038,473.334 886.362,473.334" fill="#b4ccc5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+        <polygon points="892.038,618.35 892.038,593.25 886.362,593.25 886.362,618.35" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_POST_0000_N">
+        <polygon points="167.377,874 180.623,874 180.623,531.3 167.377,531.3" fill="#ccae8a" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_POST_2400_N">
+        <polygon points="524.031,874 539.169,874 539.169,531.3 524.031,531.3" fill="#ccae8a" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_POST_4800_N">
+        <polygon points="883.05,874 895.35,874 895.35,531.3 883.05,531.3" fill="#ccae8a" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_BEAM_N_1">
+        <polygon points="174,501.023 174,531.3 531.6,531.3 531.6,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_BEAM_N_2">
+        <polygon points="531.6,501.023 531.6,531.3 889.2,531.3 889.2,501.023" fill="#ac9171" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_0_N_L">
+        <polygon points="174,595.438 174,616.162 248.5,526.523 248.5,505.8" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_2400_N_L">
+        <polygon points="531.6,595.438 531.6,616.162 606.1,526.523 606.1,505.8" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_KNEE_4800_N_L">
+        <polygon points="889.2,616.162 889.2,595.438 814.7,505.8 814.7,526.523" fill="#a5bbb4" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_1_1">
+        <polygon points="180.623,465.091 180.623,478.337 299.823,478.337 299.823,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_1_2">
+        <polygon points="299.823,465.091 299.823,478.337 419.023,478.337 419.023,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_1_3">
+        <polygon points="419.023,465.091 419.023,478.337 538.223,478.337 538.223,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_1_4">
+        <polygon points="538.223,465.091 538.223,478.337 657.423,478.337 657.423,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_1_5">
+        <polygon points="657.423,465.091 657.423,478.337 776.623,478.337 776.623,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+      <g id="C3_RAIL_1_6">
+        <polygon points="776.623,465.091 776.623,478.337 895.823,478.337 895.823,465.091" fill="#dcccb5" stroke="#1c2420" stroke-width="1.05" stroke-linejoin="round" />
+      </g>
+    </g>
+    <rect x="1210" y="375" width="520" height="39.722" fill="#dfe4de" />
+    <rect x="1210" y="375" width="499.195" height="39.722" fill="#b7c8fa" />
+    <rect x="1709.195" y="375" width="0.853" height="39.722" fill="#0033ff" />
+    <polygon points="1215.687,414.722 1677.027,414.722 1703.508,375 1242.168,375" fill="#d4b590" stroke="#1c2420" stroke-width="1.2" stroke-linejoin="round" />
+  </g>
+  <g id="layer-seams" />
+  <g id="layer-dimensions">
+    <text x="174" y="277" fill="#0033ff" font-size="15" text-anchor="middle" font-weight="400" letter-spacing="0">0</text>
+    <text x="293.2" y="277" fill="#0033ff" font-size="15" text-anchor="middle" font-weight="400" letter-spacing="0">800</text>
+    <line x1="174" y1="311" x2="293.2" y2="311" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="170" y1="317" x2="178" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="289.2" y1="317" x2="297.2" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <text x="233.6" y="301" fill="#0033ff" font-size="16" text-anchor="middle" font-weight="700" letter-spacing="0">800</text>
+    <text x="412.4" y="277" fill="#0033ff" font-size="15" text-anchor="middle" font-weight="400" letter-spacing="0">1,600</text>
+    <line x1="293.2" y1="311" x2="412.4" y2="311" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="289.2" y1="317" x2="297.2" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="408.4" y1="317" x2="416.4" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <text x="352.8" y="301" fill="#0033ff" font-size="16" text-anchor="middle" font-weight="700" letter-spacing="0">800</text>
+    <text x="531.6" y="277" fill="#0033ff" font-size="15" text-anchor="middle" font-weight="400" letter-spacing="0">2,400</text>
+    <line x1="412.4" y1="311" x2="531.6" y2="311" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="408.4" y1="317" x2="416.4" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="527.6" y1="317" x2="535.6" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <text x="472" y="301" fill="#0033ff" font-size="16" text-anchor="middle" font-weight="700" letter-spacing="0">800</text>
+    <text x="650.8" y="277" fill="#0033ff" font-size="15" text-anchor="middle" font-weight="400" letter-spacing="0">3,200</text>
+    <line x1="531.6" y1="311" x2="650.8" y2="311" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="527.6" y1="317" x2="535.6" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="646.8" y1="317" x2="654.8" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <text x="591.2" y="301" fill="#0033ff" font-size="16" text-anchor="middle" font-weight="700" letter-spacing="0">800</text>
+    <text x="770" y="277" fill="#0033ff" font-size="15" text-anchor="middle" font-weight="400" letter-spacing="0">4,000</text>
+    <line x1="650.8" y1="311" x2="770" y2="311" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="646.8" y1="317" x2="654.8" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="766" y1="317" x2="774" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <text x="710.4" y="301" fill="#0033ff" font-size="16" text-anchor="middle" font-weight="700" letter-spacing="0">800</text>
+    <text x="889.2" y="277" fill="#0033ff" font-size="15" text-anchor="middle" font-weight="400" letter-spacing="0">4,800</text>
+    <line x1="770" y1="311" x2="889.2" y2="311" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="766" y1="317" x2="774" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="885.2" y1="317" x2="893.2" y2="305" stroke="#0033ff" stroke-width="1.6" />
+    <text x="829.6" y="301" fill="#0033ff" font-size="16" text-anchor="middle" font-weight="700" letter-spacing="0">800</text>
+    <line x1="90" y1="874" x2="986" y2="874" stroke="#1c2420" stroke-width="1.5" />
+    <line x1="174" y1="874" x2="174" y2="971" stroke="#0033ff" stroke-width="1" />
+    <line x1="531.6" y1="874" x2="531.6" y2="971" stroke="#0033ff" stroke-width="1" />
+    <line x1="174" y1="920" x2="531.6" y2="920" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="170" y1="926" x2="178" y2="914" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="527.6" y1="926" x2="535.6" y2="914" stroke="#0033ff" stroke-width="1.6" />
+    <text x="352.8" y="910" fill="#0033ff" font-size="17" text-anchor="middle" font-weight="700" letter-spacing="0">2,400</text>
+    <line x1="889.2" y1="874" x2="889.2" y2="971" stroke="#0033ff" stroke-width="1" />
+    <line x1="531.6" y1="920" x2="889.2" y2="920" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="527.6" y1="926" x2="535.6" y2="914" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="885.2" y1="926" x2="893.2" y2="914" stroke="#0033ff" stroke-width="1.6" />
+    <text x="710.4" y="910" fill="#0033ff" font-size="17" text-anchor="middle" font-weight="700" letter-spacing="0">2,400</text>
+    <line x1="174" y1="968" x2="889.2" y2="968" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="170" y1="974" x2="178" y2="962" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="885.2" y1="974" x2="893.2" y2="962" stroke="#0033ff" stroke-width="1.6" />
+    <text x="531.6" y="958" fill="#0033ff" font-size="19" text-anchor="middle" font-weight="700" letter-spacing="0">4,800</text>
+    <line x1="892" y1="366.685" x2="999" y2="366.685" stroke="#0033ff" stroke-width="1.2" />
+    <line x1="975" y1="371.685" x2="983" y2="361.685" stroke="#0033ff" stroke-width="1.5" />
+    <line x1="892" y1="485.885" x2="999" y2="485.885" stroke="#0033ff" stroke-width="1.2" />
+    <line x1="975" y1="490.885" x2="983" y2="480.885" stroke="#0033ff" stroke-width="1.5" />
+    <line x1="979" y1="366.685" x2="979" y2="485.885" stroke="#0033ff" stroke-width="1.3" />
+    <text x="997" y="442" fill="#0033ff" font-size="20" text-anchor="start" font-weight="700" letter-spacing="0">800</text>
+    <text x="997" y="466" fill="#505d58" font-size="16" text-anchor="start" font-weight="400" letter-spacing="0">Truss rise</text>
+    <line x1="1210" y1="358" x2="1730" y2="358" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="1206" y1="364" x2="1214" y2="352" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="1726" y1="364" x2="1734" y2="352" stroke="#0033ff" stroke-width="1.6" />
+    <text x="1470" y="348" fill="#0033ff" font-size="17" text-anchor="middle" font-weight="700" letter-spacing="0">1,828.8 stock</text>
+    <line x1="1228.928" y1="394.861" x2="1690.268" y2="394.861" stroke="#1c2420" stroke-width="1" stroke-dasharray="7 4" />
+    <line x1="1210" y1="460.722" x2="1709.195" y2="460.722" stroke="#0033ff" stroke-width="1.3" />
+    <line x1="1206" y1="466.722" x2="1214" y2="454.722" stroke="#0033ff" stroke-width="1.6" />
+    <line x1="1705.195" y1="466.722" x2="1713.195" y2="454.722" stroke="#0033ff" stroke-width="1.6" />
+    <text x="1459.598" y="450.722" fill="#0033ff" font-size="17" text-anchor="middle" font-weight="700" letter-spacing="0">1,755.6 blank</text>
+  </g>
+  <g id="layer-annotations">
+    <text x="62" y="50" fill="#0033ff" font-size="16" text-anchor="start" font-weight="700" letter-spacing="1.7">SECOND GRAIN     /     FORM FOLLOWS AVAILABILITY</text>
+    <text x="1738" y="50" fill="#505d58" font-size="16" text-anchor="end" font-weight="700" letter-spacing="1">SIDE ELEVATION   +   CUTTING DETAIL     /     mm</text>
+    <text x="60" y="120" fill="#1c2420" font-size="50" text-anchor="start" font-weight="400" letter-spacing="0">03 · Stock-Driven Modulation — Open Pavilion</text>
+    <line x1="62" y1="152" x2="1738" y2="152" stroke="#1c2420" stroke-width="1.6" />
+    <text x="62" y="199" fill="#0033ff" font-size="16" text-anchor="start" font-weight="700" letter-spacing="1.4">01    /    LONGITUDINAL ELEVATION</text>
+    <text x="62" y="242" fill="#1c2420" font-size="31" text-anchor="start" font-weight="400" letter-spacing="0">Two bays from 2,438.4 mm stock</text>
+    <text x="1210" y="199" fill="#0033ff" font-size="16" text-anchor="start" font-weight="700" letter-spacing="1.4">02    /    RAFTER BLANK</text>
+    <text x="1210" y="242" fill="#1c2420" font-size="31" text-anchor="start" font-weight="400" letter-spacing="0">From axis to blank</text>
+    <text x="1210" y="291" fill="#505d58" font-size="16" text-anchor="start" font-weight="400" letter-spacing="0">C3_F01_RAFTER_N    /    120235_001</text>
+    <text x="1210" y="511" fill="#505d58" font-size="18" text-anchor="start" font-weight="400" letter-spacing="0">33.69° from square   /   3 mm kerf</text>
+    <text x="1210" y="551" fill="#505d58" font-size="16" text-anchor="start" font-weight="400" letter-spacing="0">Trim shown equally at both ends for clarity.</text>
+    <text x="1130" y="242" fill="#0033ff" font-size="18" text-anchor="end" font-weight="400" letter-spacing="0">7 trusses   /   800 mm pitch</text>
+  </g>
+  <g id="layer-legend">
+    <line x1="62" y1="1004" x2="1738" y2="1004" stroke="#1c2420" stroke-width="1.3" />
+    <text x="62" y="1047" fill="#505d58" font-size="17" text-anchor="start" font-weight="400" letter-spacing="0">98 installed parts from 52 stock bars; physical fasteners and foundation anchorage remain unverified.</text>
+    <line x1="1210" y1="588" x2="1738" y2="588" stroke="#b8c1bb" stroke-width="1" />
+    <text x="1210" y="624" fill="#1c2420" font-size="21" text-anchor="start" font-weight="400" letter-spacing="0">Installed axis</text>
+    <text x="1738" y="624" fill="#1c2420" font-size="22" text-anchor="end" font-weight="400" letter-spacing="0">1,622.5 mm</text>
+    <line x1="1210" y1="648" x2="1738" y2="648" stroke="#b8c1bb" stroke-width="1" />
+    <text x="1210" y="684" fill="#1c2420" font-size="21" text-anchor="start" font-weight="400" letter-spacing="0">Angled ends</text>
+    <text x="1738" y="684" fill="#1c2420" font-size="22" text-anchor="end" font-weight="400" letter-spacing="0">+  93.1 mm</text>
+    <line x1="1210" y1="708" x2="1738" y2="708" stroke="#b8c1bb" stroke-width="1" />
+    <text x="1210" y="744" fill="#1c2420" font-size="21" text-anchor="start" font-weight="400" letter-spacing="0">Square trim</text>
+    <text x="1738" y="744" fill="#1c2420" font-size="22" text-anchor="end" font-weight="400" letter-spacing="0">+  40.0 mm</text>
+    <line x1="1210" y1="774" x2="1738" y2="774" stroke="#0033ff" stroke-width="2" />
+    <text x="1210" y="821" fill="#0033ff" font-size="23" text-anchor="start" font-weight="700" letter-spacing="0">Required blank</text>
+    <text x="1738" y="821" fill="#0033ff" font-size="32" text-anchor="end" font-weight="700" letter-spacing="0">1,755.6 mm</text>
+    <text x="1210" y="896" fill="#505d58" font-size="19" text-anchor="start" font-weight="400" letter-spacing="0">Residual after one crosscut</text>
+    <text x="1738" y="896" fill="#1c2420" font-size="21" text-anchor="end" font-weight="700" letter-spacing="0">70.2 mm</text>
+  </g>
+</svg>
