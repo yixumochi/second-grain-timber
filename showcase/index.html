@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="../assets/blueprint.css?v=20261108-films">
 <link rel="stylesheet" href="object-stage.css?v=20261108-tabs">
 <script type="module" src="object-stage.js?v=round3"></script>
-<link rel="stylesheet" href="research-atlas.css?v=4">
+<link rel="stylesheet" href="research-atlas.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to research</a>
@@ -232,7 +232,7 @@
   </div>
   <details class="ai-evidence-detail"><summary>Where the building code enters—and what this experiment establishes</summary><p>The research’s Seattle 2021 code map separates material eligibility, grading, design properties and member checks. Section [W] 2303.1.1.3 addresses qualifying used solid-sawn dimensional lumber in good condition and without decay. A large beam cannot simply be assigned that fallback from its photographs.</p><p>The 20 mm buffer is a research assumption, not a crack allowance supplied by this clause. The 600/900 mm tests are isolated allocation probes; this trim was not applied to the three final building allocations.</p><div class="ai-source-links"><a href="https://www.seattle.gov/documents/departments/sdci/codes/seattlebuildingcode/2021sbcchapter23.pdf" target="_blank" rel="noopener">Seattle 2021 · Chapter 23</a><a href="assets/narrative/DEFECT_TO_CODE_EVIDENCE_MATRIX.md">Saved defect-to-code evidence matrix</a><a href="assets/narrative/defect-experiments.json" download>Saved cutting experiments</a></div></details>
 </section>
-<section class="ai-bridge" aria-labelledby="material-bridge-title"><h2 id="material-bridge-title">The material decision becomes<br>a design constraint.</h2><p>A required span becomes harder to supply when usable stock gets shorter. The design workflow must then compare another source, a different span or an allowed support strategy—and seek more evidence where needed.</p><p class="caption">This is the proposed connection between the two research lines. The saved material probes and building studies below are separate records, not one demonstrated end-to-end run.</p><a class="button primary" href="#algorithm">Follow the design Agent</a><a class="text-link" href="#material-inspection">Inspect the detailed material viewers</a></section>
+<section class="ai-bridge" aria-labelledby="material-bridge-title"><h2 id="material-bridge-title">The material decision becomes<br>a design constraint.</h2><p>A required span becomes harder to supply when usable stock gets shorter. The design workflow must then compare another source, a different span or an allowed support strategy—and seek more evidence where needed.</p><p class="caption">This is the proposed connection between the two research lines. The saved material probes and building studies below are separate records, not one demonstrated end-to-end run.</p><a class="button primary" href="#design">Continue to computational design</a><a class="text-link" href="#material-inspection">Inspect the detailed material viewers</a></section>
 
 </div></details>
 <details class="ai-archive-block" id="material-tools"><summary>Detailed material viewers & source archive</summary><div class="ai-archive-content">
@@ -1013,24 +1013,33 @@
 <section class="sg">
 <p class="sg-label">05 / Architectural applications</p>
 <header class="sg-lead">
-<h1>Three decisions at the joint</h1>
-<p>A notch, a terminal tie and a column base each test a different assumption. Open a case for the building study or inspect its dimensioned connection drawing.</p>
+<h1>Form Follows Availability</h1>
+<p>Three designs start with the same reclaimed timber inventory. Each lets a different constraint shape the architecture, from the role of a single board to the rhythm of an entire roof.</p>
 </header>
 <div class="sg-grid">
-<article><a href="#case1"><img data-media-src="nodes/case1-node.svg" alt="" decoding="async"><span class="sg-label">01 / Mixed sections</span>
-<h2>Timber Shelter ↗</h2></a>
-<p>Six trial grooves clear six intersections but leave only 54.9% of the local area and 16.5% of one second moment of area. The groove was rejected. Fastener capacity remains open.</p>
-<a class="sg-link" href="technical.html#case1-node">Inspect connection ↗</a>
+<article>
+<a href="#case1">
+<img data-media-src="../assets/garden-arrival.webp" alt="The timber shelter and its covered entrance in a garden" width="1536" height="1024" decoding="async">
+<span class="sg-label">01 / Building roles</span>
+<h2>Timber Shelter ↗</h2>
+</a>
+<p>87 bars supply 155 installed parts. Different lengths and sections serve distinct roles in the frame, bracing and cladding.</p>
 </article>
-<article><a href="#case2"><img data-media-src="nodes/case2-node.svg" alt="" decoding="async"><span class="sg-label">02 / Strip spacing</span>
-<h2>Contour Bench ↗</h2></a>
-<p>Four end contacts allow rotation. A third, non-collinear tie raises local rank from 5/6 to 6/6. The earlier mechanism cannot serve as a displacement baseline.</p>
-<a class="sg-link" href="technical.html#case2-node">Inspect connection ↗</a>
+<article>
+<a href="#case2">
+<img data-media-src="assets/narrative/case2-garden-render.webp" alt="The curved bench assembled from straight timber strips" width="1536" height="1024" decoding="async">
+<span class="sg-label">02 / Assembly topology</span>
+<h2>Contour Bench ↗</h2>
+</a>
+<p>The bench extends from 3.623 to 6.058 m to use available sections. It retains 716/716 strip IDs and 1,264/1,264 contact pairs.</p>
 </article>
-<article><a href="#case3"><img data-media-src="nodes/case3-node.svg" alt="" decoding="async"><span class="sg-label">03 / Bay rhythm</span>
-<h2>Open Pavilion ↗</h2></a>
-<p>The rafter meets the side of the tie. Five of eight cases need hold-downs. Positive Y wind peaks at 6.029 kN tension (node 98) and 2.893 kN shear (node 100).</p>
-<a class="sg-link" href="technical.html#case3-node">Inspect connection ↗</a>
+<article>
+<a href="#case3">
+<img data-media-src="assets/narrative/case3-garden-render.webp" alt="The open pavilion with repeating timber bays and exposed roof trusses" width="1536" height="1024" decoding="async">
+<span class="sg-label">03 / Structural rhythm</span>
+<h2>Open Pavilion ↗</h2>
+</a>
+<p>2,438.4 mm stock sets 2,400 mm bays and an 800 mm truss pitch. The frame uses 98 parts from 52 bars.</p>
 </article>
 </div>
 </section>
@@ -1056,42 +1065,27 @@
 </section>
 </div>
 <div data-chapter="case1" id="case1" hidden class="case-detail" data-case-detail="1">
-<section class="detail-intro">
-<a href="#cases">← Case studies</a>
-<div class="detail-title">
+<section class="sg sg-hero">
+<a class="sg-back" href="#cases">← Architectural applications</a>
+<div class="sg-outcome">
+<img data-media-src="../assets/garden-arrival.webp" alt="The timber shelter and its covered entrance in a garden" width="1536" height="1024" decoding="async">
 <div>
+<p class="sg-label">01 / Building roles</p>
 <h1>Timber Shelter</h1>
-<p class="figure-context">CASE 01 / Mixed sections / multiple building roles</p>
-<p class="detail-question">Connect framing, enclosure and supported seams within a finite stock pool.</p>
-</div>
-<img data-media-src="../assets/update/assembled.webp" alt="Saved Timber Shelter model" width="1600" height="1333" loading="lazy" decoding="async">
-</div>
-<div class="detail-stats">
-<span>
-<b>155</b> installed parts</span>
-<span>
-<b>87</b> unique source bars</span>
-<span>Independent inventory scenario<br>Saved allocation + preliminary analysis</span>
-</div>
-<p><a class="text-link" href="#ai-structural-change">See how structural feedback changed the supporting assembly</a></p>
-</section>
-<section class="sg sg-detail">
-<p class="sg-label">01 / Connection study</p>
-<div class="sg-pair">
-<div>
-<h2>A notch clears the clash. What remains?</h2>
-<p>Six trial grooves clear six intersections but leave only 54.9% of the local area and 16.5% of one second moment of area. The groove was rejected. Fastener capacity remains open.</p>
-<p>Positive Y wind: 56.178 → 11.793 mm. Self-weight: 3.065 → 13.682 mm. Increasing connector penalty stiffness tenfold changed peak displacement by at most 0.0000761 mm across 15 cases. This checks numerical sensitivity only.</p>
-<a class="sg-link" href="technical.html#case1-node">Review the evidence ↗</a>
-</div>
-<div><a href="nodes/case1-node.svg"><img data-media-src="nodes/case1-node.svg" alt="Open the dimensioned Timber Shelter joint drawing"></a>
+<p>Timber of different lengths and sections supplies the frame, braces and cladding, with supported seams where a single bar falls short.</p>
+<dl>
+<div><dt>Stock bars</dt><dd>87</dd></div>
+<div><dt>Installed parts</dt><dd>155</dd></div>
+<div><dt>Design members</dt><dd>125</dd></div>
+<div><dt>Supported seams</dt><dd>30</dd></div>
+</dl>
 </div>
 </div>
 </section>
 <section>
 <div class="section-heading">
 <div>
-<h2>A different brief.<br>A different response.</h2>
+<h2>Designing the shelter</h2>
 <p class="figure-context">BRIEF → DECISION</p>
 </div>
 <p>A small public exhibition shelter</p>
@@ -1148,7 +1142,7 @@
 <section>
 <div class="section-heading">
 <div>
-<h2>From source.<br>To position.</h2>
+<h2>Allocating the timber</h2>
 <p class="figure-context">ALLOCATION PLAYBACK</p>
 </div>
 <p>Music only. Saved source-to-part-to-member relationships; no new allocation.</p>
@@ -1158,6 +1152,23 @@
 </video>
 <p class="caption">Allocation visualization, not a validated physical assembly sequence.</p>
 </section>
+<section class="case-evidence sg-checks">
+<details id="case1-verification">
+<summary>Structural Verification &amp; Joint Checks</summary>
+<section class="sg sg-detail">
+<p class="sg-label">01 / Connection study</p>
+<div class="sg-pair">
+<div>
+<h2>A notch clears the clash. What remains?</h2>
+<p>Six trial grooves clear six intersections but leave only 54.9% of the local area and 16.5% of one second moment of area. The groove was rejected. Fastener capacity remains open.</p>
+<p>Positive Y wind: 56.178 → 11.793 mm. Self-weight: 3.065 → 13.682 mm. Increasing connector penalty stiffness tenfold changed peak displacement by at most 0.0000761 mm across 15 cases. This checks numerical sensitivity only.</p>
+<a class="sg-link" href="technical.html#case1-node">Review the evidence ↗</a>
+</div>
+<div><a href="nodes/case1-node.svg"><img data-media-src="nodes/case1-node.svg" alt="Open the dimensioned Timber Shelter joint drawing"></a>
+</div>
+</div>
+</section>
+<p><a class="text-link" href="#ai-structural-change">See how structural feedback changed the supporting assembly</a></p>
 <section>
 <div class="section-heading">
 <div>
@@ -1198,35 +1209,31 @@
 <p>Case 1 building loads, Case 2 furniture patch loads and Case 3 pavilion loads differ. Their maximum displacements are not a common-load performance ranking.</p>
 </details>
 </section>
+</details>
+</section>
 <div class="next">
 <a class="button" href="#cases">← Compare the cases</a>
 <a class="button" href="/second-grain-timber/#analysis">Inspect the full case ↗</a>
 </div>
 </div>
 <div data-chapter="case2" id="case2" hidden class="case-detail" data-case-detail="2">
-<section class="detail-intro">
-<a href="#cases">← Case studies</a>
-<div class="detail-title">
+<section class="sg sg-hero">
+<a class="sg-back" href="#cases">← Architectural applications</a>
+<div class="sg-outcome">
+<img data-media-src="assets/narrative/case2-garden-render.webp" alt="The curved bench assembled from straight timber strips" width="1536" height="1024" decoding="async">
 <div>
+<p class="sg-label">02 / Assembly topology</p>
 <h1>Contour Bench</h1>
-<p class="figure-context">FOCUS</p>
-<p class="detail-question">Build a curve from straight timber strips.</p>
-</div>
-<img data-media-src="assets/narrative/case2-garden-render.webp" alt="Contour Bench garden rendering" width="1536" height="1024" loading="lazy" decoding="async">
-</div>
-</section>
-<section class="sg sg-detail">
-<p class="sg-label">02 / Connection study</p>
-<div class="sg-pair">
-<div>
-<h2>One rotation left free</h2>
-<p>Four end contacts allow rotation. A third, non-collinear tie raises local rank from 5/6 to 6/6. The earlier mechanism cannot serve as a displacement baseline.</p>
-<p>The full model moves from rank 4,292/4,296 to 4,296/4,296. Physical slip and bearing friction still need testing.</p>
-<a class="sg-link" href="technical.html#case2-node">Review the evidence ↗</a>
-</div>
-<div><a href="nodes/case2-node.svg"><img data-media-src="nodes/case2-node.svg" alt="Open the dimensioned Contour Bench joint drawing"></a>
+<p>Thicker strips from the available stock stretch the bench while preserving every strip identity and every contact between strips.</p>
+<dl>
+<div><dt>Stock bars</dt><dd>120</dd></div>
+<div><dt>Bench length</dt><dd>3.623 → 6.058 m</dd></div>
+<div><dt>Strip IDs retained</dt><dd>716/716</dd></div>
+<div><dt>Contact pairs retained</dt><dd>1,264/1,264</dd></div>
+</dl>
 </div>
 </div>
+<p><a class="text-link" href="#ai-form-change">Compare the geometry before and after stock adaptation</a></p>
 </section>
 <section class="case-focus-film"><h2>Design</h2>
 <video controls playsinline preload="none" data-media-poster="assets/narrative/case2-design-focus-hd-poster.webp" class="agent-video">
@@ -1240,16 +1247,7 @@
 </section>
 <section class="case-evidence">
 <details>
-<summary>Research evidence</summary>
-<div class="detail-stats">
-<span>
-<b>716</b> installed parts</span>
-<span>
-<b>120</b> unique source bars</span>
-<span>Independent inventory scenario<br>Saved allocation + preliminary analysis</span>
-</div>
-<p><a class="text-link" href="#ai-form-change">Compare the geometry before and after stock adaptation</a></p>
-
+<summary>Design brief and dialogue notes</summary>
 
 <p class="caption">Edited paraphrase of saved instructions and decisions. Final geometry shown in presentation stages; not historical iterations, a verbatim transcript or a live API response.</p>
 <details>
@@ -1263,15 +1261,15 @@
 <p>
 <b>AGENT</b> Saved result: 716 strips, one shared stock ledger. Compare self-weight, central TOTAL 1 kN and eccentric TOTAL 1 kN under the accepted R03 connections.</p>
 </details>
+</details>
 <div class="case-finding">
 <span>STOCK-DRIVEN CHANGE</span>
 <p>38.1 × 88.9 mm sections and 76.2 mm station pitch replace the thin prototype family; all 716 strip IDs are retained.</p>
 </div>
 
-
 <p class="caption">Allocation visualization, not a validated physical assembly sequence.</p>
 
-
+</section>
 <section>
 <div class="section-heading">
 <div>
@@ -1301,7 +1299,22 @@
 <p class="caption">Original pattern-based MILP; authored/adapted geometry enters as demand. No new solve is performed by this page.</p>
 <a href="../case2/explore/data/case2.json" download>Saved allocation record ↓</a>
 </section>
-
+<section class="case-evidence sg-checks">
+<details id="case2-verification">
+<summary>Structural Verification &amp; Joint Checks</summary>
+<section class="sg sg-detail">
+<p class="sg-label">02 / Connection study</p>
+<div class="sg-pair">
+<div>
+<h2>One rotation left free</h2>
+<p>Four end contacts allow rotation. A third, non-collinear tie raises local rank from 5/6 to 6/6. The earlier mechanism cannot serve as a displacement baseline.</p>
+<p>The full model moves from rank 4,292/4,296 to 4,296/4,296. Physical slip and bearing friction still need testing.</p>
+<a class="sg-link" href="technical.html#case2-node">Review the evidence ↗</a>
+</div>
+<div><a href="nodes/case2-node.svg"><img data-media-src="nodes/case2-node.svg" alt="Open the dimensioned Contour Bench joint drawing"></a>
+</div>
+</div>
+</section>
 <section>
 <div class="section-heading">
 <div>
@@ -1344,34 +1357,26 @@
 </section>
 </details>
 </section>
-
 <div class="next">
 <a class="button" href="#cases">← Compare the cases</a>
 <a class="button" href="/second-grain-timber/case2/explore/#verification">Inspect the full case ↗</a>
 </div>
 </div>
 <div data-chapter="case3" id="case3" hidden class="case-detail" data-case-detail="3">
-<section class="detail-intro">
-<a href="#cases">← Case studies</a>
-<div class="detail-title">
+<section class="sg sg-hero">
+<a class="sg-back" href="#cases">← Architectural applications</a>
+<div class="sg-outcome">
+<img data-media-src="assets/narrative/case3-garden-render.webp" alt="The open pavilion with repeating timber bays and exposed roof trusses" width="1536" height="1024" decoding="async">
 <div>
+<p class="sg-label">03 / Structural rhythm</p>
 <h1>Open Pavilion</h1>
-<p class="figure-context">FOCUS</p>
-<p class="detail-question">Set frame spans from available timber lengths.</p>
-</div>
-<img data-media-src="assets/narrative/case3-garden-render.webp" alt="Open Pavilion garden rendering" width="1536" height="1024" loading="lazy" decoding="async">
-</div>
-</section>
-<section class="sg sg-detail">
-<p class="sg-label">03 / Connection study</p>
-<div class="sg-pair">
-<div>
-<h2>A frame that still needs anchoring</h2>
-<p>The rafter meets the side of the tie. Five of eight cases need hold-downs. Positive Y wind peaks at 6.029 kN tension (node 98) and 2.893 kN shear (node 100).</p>
-<p>The 1,622.498 mm rafter axis needs 93.133 mm for sloping ends and 40 mm for trimming. The resulting blank is 1,755.631 mm. Connection and foundation design remain open.</p>
-<a class="sg-link" href="technical.html#case3-node">Review the evidence ↗</a>
-</div>
-<div><a href="nodes/case3-node.svg"><img data-media-src="nodes/case3-node.svg" alt="Open the dimensioned Open Pavilion joint drawing"></a>
+<p>A 2,438.4 mm stock length sets the bay span, with three equal truss intervals in each bay.</p>
+<dl>
+<div><dt>Stock bars</dt><dd>52</dd></div>
+<div><dt>Installed parts</dt><dd>98</dd></div>
+<div><dt>Bay span</dt><dd>2,400 mm</dd></div>
+<div><dt>Truss pitch</dt><dd>800 mm</dd></div>
+</dl>
 </div>
 </div>
 </section>
@@ -1387,16 +1392,9 @@
 </section>
 <section class="case-evidence">
 <details>
-<summary>Research evidence</summary>
-<div class="detail-stats">
-<span>
-<b>98</b> installed parts</span>
-<span>
-<b>52</b> unique source bars</span>
-<span>Independent inventory scenario<br>Saved allocation + preliminary analysis</span>
-</div>
-<p><a class="text-link" href="#design-code-title">See how intent, material eligibility and structure enter the design</a></p>
+<summary>Design brief and dialogue notes</summary>
 
+<p><a class="text-link" href="#design-code-title">See how intent, material eligibility and structure enter the design</a></p>
 
 <p class="caption">Edited paraphrase of saved instructions and decisions. Final geometry shown in presentation stages; not historical iterations, a verbatim transcript or a live API response.</p>
 <details>
@@ -1410,15 +1408,15 @@
 <p>
 <b>AGENT</b> Saved result: 98 installed members. The preliminary wind response requires anchorage assumptions; site-specific compliance and physical anchor capacity remain unresolved.</p>
 </details>
+</details>
 <div class="case-finding">
 <span>STOCK-DRIVEN CHANGE</span>
 <p>The stock-adapted working layout retains repeated gable frames; angled-end allowances are included in cutting blanks.</p>
 </div>
 
-
 <p class="caption">Allocation visualization, not a validated physical assembly sequence.</p>
 
-
+</section>
 <section>
 <div class="section-heading">
 <div>
@@ -1448,7 +1446,22 @@
 <p class="caption">Original pattern-based MILP; authored/adapted geometry enters as demand. No new solve is performed by this page.</p>
 <a href="../case3/data/case3.json" download>Saved allocation record ↓</a>
 </section>
-
+<section class="case-evidence sg-checks">
+<details id="case3-verification">
+<summary>Structural Verification &amp; Joint Checks</summary>
+<section class="sg sg-detail">
+<p class="sg-label">03 / Connection study</p>
+<div class="sg-pair">
+<div>
+<h2>A frame that still needs anchoring</h2>
+<p>The rafter meets the side of the tie. Five of eight cases need hold-downs. Positive Y wind peaks at 6.029 kN tension (node 98) and 2.893 kN shear (node 100).</p>
+<p>The 1,622.498 mm rafter axis needs 93.133 mm for sloping ends and 40 mm for trimming. The resulting blank is 1,755.631 mm. Connection and foundation design remain open.</p>
+<a class="sg-link" href="technical.html#case3-node">Review the evidence ↗</a>
+</div>
+<div><a href="nodes/case3-node.svg"><img data-media-src="nodes/case3-node.svg" alt="Open the dimensioned Open Pavilion joint drawing"></a>
+</div>
+</div>
+</section>
 <section>
 <div class="section-heading">
 <div>
@@ -1491,7 +1504,6 @@
 </section>
 </details>
 </section>
-
 <div class="next">
 <a class="button" href="#cases">← Compare the cases</a>
 <a class="button" href="/second-grain-timber/case3/#verification">Inspect the full case ↗</a>
