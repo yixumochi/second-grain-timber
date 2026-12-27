@@ -163,3 +163,15 @@ main > div > .sg-checks { padding-block: 12px; }
   .sg-outcome dl { margin-top: 16px; gap: 10px; }
   .sg-outcome dt { font-size: 12px; }
 }
+
+/* Three modes of stock-driven design */
+#cases .sg-lead h2 { font-size: clamp(20px, 1.7vw, 28px); }
+.sg-mode-role { display: block; margin-top: 8px; color: var(--muted); font-size: 15px; }
+main > div > .sg-mode { padding-block: var(--gap); }
+.sg-sheet { display: block; color: var(--portfolio-blue); font-size: 15px; }
+.sg-sheet img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+.sg-sheet span { float: right; margin: 14px 0 0 24px; }
+.sg-mode p { margin-top: 14px; }
+@media (max-width: 840px) {
+  .sg-sheet span { display: block; float: none; margin: 12px 0 0; }
+}
