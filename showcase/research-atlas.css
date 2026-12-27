@@ -178,3 +178,12 @@ main > div > .sg-mode { padding-block: var(--gap); }
 @media (max-width: 840px) {
   .sg-sheet span { display: block; float: none; margin: 12px 0 0; }
 }
+
+.sg-extra { margin: 18px 0; border-block: 1px solid var(--line); padding-block: 12px; }
+.sg-extra summary { color: var(--portfolio-blue); cursor: pointer; }
+.sg-decision a { display: inline-block; margin: 16px 20px 0 0; }
+body .mast > .archive-link { max-width: none; }
+@media (max-width: 580px) {
+  body .mast > .archive-link { max-width: 92px; }
+  .footer { display: flex; flex-wrap: wrap; gap: 14px; }
+}

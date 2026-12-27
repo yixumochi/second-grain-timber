@@ -13,19 +13,19 @@
 <link rel="stylesheet" href="evidence-plates.css?v=20261108-cover-loop">
 <script defer src="navigation.js?v=round3">
 </script>
-<script type="module" src="research.js?v=round3"></script>
+<script type="module" src="research.js?v=appendix1"></script>
 <script type="module" src="ai-pathways.js?v=round3"></script>
 <link rel="stylesheet" href="../assets/blueprint.css?v=20261108-films">
 <link rel="stylesheet" href="object-stage.css?v=20261108-tabs">
 <script type="module" src="object-stage.js?v=round3"></script>
-<link rel="stylesheet" href="research-atlas.css?v=7">
+<link rel="stylesheet" href="research-atlas.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to research</a>
 <header class="mast">
 <a class="brand" href="#cover">SECOND GRAIN<small>Reclaimed matter · Computational design</small>
 </a>
-<a class="archive-link" href="technical.html">06 Evidence <span aria-hidden="true">↗</span>
+<a class="archive-link" href="technical.html">Technical Appendix <span aria-hidden="true">↗</span>
 </a>
 </header>
 <nav class="chapter-nav" aria-label="Research chapters">
@@ -35,7 +35,6 @@
 <a href="#allocation">03 Material Allocation</a>
 <a href="#feedback">04 Adaptive Feedback</a>
 <a href="#cases">05 Applications</a>
-<a href="technical.html">06 Research Evidence ↗</a>
 </nav>
 <main id="main">
 <p id="load-status" role="status" hidden>Loading saved evidence…</p>
@@ -176,29 +175,25 @@
 <span>photograph / mask pairs</span>
 </div>
 </div>
-<div class="update-flow">
-<span>New / changed listing</span>
-<b>→</b>
-<span>Refresh source snapshot</span>
-<b>→</b>
-<span>Process affected evidence</span>
-<b>→</b>
-<span>Version usable stock</span>
-<b>→</b>
-<span>New design scenario</span>
-</div>
-<p class="caption">Designed for repeatable updates as seller stock changes. This public-facing preview uses a saved snapshot, not a continuously polling live feed. New evidence can enter a new inventory version; accepted case runs keep their original snapshot.</p>
+<p class="caption">The saved inventory is a snapshot. A proposed trim on beam 115200 leaves about 830 mm. A 600 mm part fits, but a 900 mm part does not. None of the final allocations uses this experimental trim.</p>
+<a class="text-link" href="#ai-defect">Compare the two lengths ↗</a>
 <a class="button primary" href="#design">Continue to computational design →</a>
 </section>
-<details class="ai-archive-block"><summary>Method notes, secondary specimen and trim trials</summary><div class="ai-archive-content">
-<section class="ai-opening" aria-labelledby="material-ai-title">
-  <h1 id="material-ai-title">From scattered photographs<br>to material decisions.</h1>
-  <p class="ai-deck">Visual AI makes incomplete timber listings inspectable. The evidence then meets the requirements for reuse—and changes what a piece can supply.</p>
-  <div class="ai-inputs">
-    <div><h2>The available evidence</h2><p>A few seller photographs, awkward viewpoints, nominal dimensions and descriptions. Hidden surfaces and internal condition remain unknown.</p></div>
-    <div><h2>The evidence we need</h2><p>Identity, geometry, condition and a suitable reuse pathway. Seattle’s timber provisions help define the questions before a material is assigned to a building.</p></div>
+<details class="ai-archive-block"><summary>Trim trials and photo reconstruction</summary><div class="ai-archive-content">
+<h2 id="material-ai-title">Beam 115200</h2>
+<section class="ai-defect-story" id="ai-defect" aria-labelledby="defect-ai-title">
+  <div class="section-heading"><h2 id="defect-ai-title">A suspected crack changes<br>the allocation question.</h2><p>A second specimen: Earthwise 115200, a rough-sawn beam chunk. This recorded experiment connects a visual candidate to a proposed usable interval.</p></div>
+  <div class="ai-split">
+    <figure class="ai-defect-figure"><div class="ai-switches" role="group" aria-label="Crack evidence view"><button data-crack-view="source" aria-pressed="false">Source photograph</button><button data-crack-view="candidate" aria-pressed="true">Detected candidate</button><button data-crack-view="cloud" aria-pressed="false">Mapped points</button></div><img id="crack-evidence-image" data-media-src="assets/ai-process/115200-automatic-detail.jpg" alt="Saved automatic crack-like candidate on specimen 115200" loading="lazy"><figcaption id="crack-evidence-caption">C01 · Local-contrast computer vision identifies a crack-like candidate. The saved mapping links 18 points to the same source view; depth is unresolved.</figcaption></figure>
+    <div class="ai-decision-copy"><h3>Detection becomes a decision<br>through review.</h3><ol class="ai-decision-steps"><li><strong>Locate the candidate.</strong> A CPU black-hat/local-contrast detector marks a visible split-like opening. This is a candidate, not a certified defect grade.</li><li><strong>Check what can be concluded.</strong> Review the image, the material’s reuse pathway and the evidence still needed. Crack depth and internal condition are not established.</li><li><strong>Test a trim scenario.</strong> The saved experiment uses a 20 mm research buffer and a 3 mm preparation kerf. Its photo-to-length mapping is approximate.</li><li><strong>Re-run the allocation question.</strong> A shorter usable interval can remove a previously feasible cutting option.</li></ol></div>
   </div>
+  <div class="ai-cut-experiment">
+    <div><h3>What can this piece supply now?</h3><p>Choose one of the two saved demand probes.</p><div class="ai-switches" role="group" aria-label="Saved demand probe"><button data-demand="900" aria-pressed="true">900 mm member</button><button data-demand="600" aria-pressed="false">600 mm member</button></div></div>
+    <div class="ai-cut-result"><div class="ai-bar-label"><span>Seller length</span><strong>1104.90 mm</strong></div><div class="ai-stock-bar" aria-label="Retained ≈830 millimetres, preparation kerf 3 millimetres, excluded ≈274 millimetres"><span class="ai-retained">≈830 mm retained</span><span class="ai-kerf"></span><span class="ai-excluded">≈274 mm excluded</span></div><p class="caption">3 mm preparation kerf between retained and excluded intervals.</p><div id="demand-result" aria-live="polite" aria-atomic="true"><p class="ai-result-line"><span>Before trim: feasible</span><strong>After trim: infeasible</strong></p><p id="demand-explanation">The 900 mm demand no longer fits the proposed ≈830 mm usable interval.</p></div></div>
+  </div>
+  <details class="ai-evidence-detail"><summary>Where the building code enters—and what this experiment establishes</summary><p>The research’s Seattle 2021 code map separates material eligibility, grading, design properties and member checks. Section [W] 2303.1.1.3 addresses qualifying used solid-sawn dimensional lumber in good condition and without decay. A large beam cannot simply be assigned that fallback from its photographs.</p><p>The 20 mm buffer is a research assumption, not a crack allowance supplied by this clause. The 600/900 mm tests are isolated allocation probes; this trim was not applied to the three final building allocations.</p><div class="ai-source-links"><a href="https://www.seattle.gov/documents/departments/sdci/codes/seattlebuildingcode/2021sbcchapter23.pdf" target="_blank" rel="noopener">Seattle 2021 · Chapter 23</a><a href="assets/narrative/DEFECT_TO_CODE_EVIDENCE_MATRIX.md">Saved defect-to-code evidence matrix</a><a href="assets/narrative/defect-experiments.json" download>Saved cutting experiments</a></div></details>
 </section>
+<details class="ai-evidence-detail"><summary>Secondary specimen · 99397 cedar slab</summary>
 <section class="ai-material-reader" aria-labelledby="visual-ai-title">
   <div class="section-heading"><h2 id="visual-ai-title">Watch a listing become<br>spatial evidence.</h2><p>Earthwise 99397 · Cedar slab<br>Two source photographs. One saved VGGT scene. Choose a stage to inspect its actual output.</p></div>
   <div class="ai-reader">
@@ -220,22 +215,11 @@
   </div>
   <details class="ai-evidence-detail"><summary>Open the source and method record</summary><p>View 1 contributes 7,414 retained points; view 2 contributes 7,872. The combined 15,286 points retain their original VGGT common-scene placement. No new registration, hole filling or unseen geometry was created for this presentation.</p><a href="assets/ai-process/process.json" download>Download the extracted process record</a></details>
 </section>
-<section class="ai-defect-story" id="ai-defect" aria-labelledby="defect-ai-title">
-  <div class="section-heading"><h2 id="defect-ai-title">A suspected crack changes<br>the allocation question.</h2><p>A second specimen: Earthwise 115200, a rough-sawn beam chunk. This recorded experiment connects a visual candidate to a proposed usable interval.</p></div>
-  <div class="ai-split">
-    <figure class="ai-defect-figure"><div class="ai-switches" role="group" aria-label="Crack evidence view"><button data-crack-view="source" aria-pressed="false">Source photograph</button><button data-crack-view="candidate" aria-pressed="true">Detected candidate</button><button data-crack-view="cloud" aria-pressed="false">Mapped points</button></div><img id="crack-evidence-image" data-media-src="assets/ai-process/115200-automatic-detail.jpg" alt="Saved automatic crack-like candidate on specimen 115200" loading="lazy"><figcaption id="crack-evidence-caption">C01 · Local-contrast computer vision identifies a crack-like candidate. The saved mapping links 18 points to the same source view; depth is unresolved.</figcaption></figure>
-    <div class="ai-decision-copy"><h3>Detection becomes a decision<br>through review.</h3><ol class="ai-decision-steps"><li><strong>Locate the candidate.</strong> A CPU black-hat/local-contrast detector marks a visible split-like opening. This is a candidate, not a certified defect grade.</li><li><strong>Check what can be concluded.</strong> Review the image, the material’s reuse pathway and the evidence still needed. Crack depth and internal condition are not established.</li><li><strong>Test a trim scenario.</strong> The saved experiment uses a 20 mm research buffer and a 3 mm preparation kerf. Its photo-to-length mapping is approximate.</li><li><strong>Re-run the allocation question.</strong> A shorter usable interval can remove a previously feasible cutting option.</li></ol></div>
-  </div>
-  <div class="ai-cut-experiment">
-    <div><h3>What can this piece supply now?</h3><p>Choose one of the two saved demand probes.</p><div class="ai-switches" role="group" aria-label="Saved demand probe"><button data-demand="900" aria-pressed="true">900 mm member</button><button data-demand="600" aria-pressed="false">600 mm member</button></div></div>
-    <div class="ai-cut-result"><div class="ai-bar-label"><span>Seller length</span><strong>1104.90 mm</strong></div><div class="ai-stock-bar" aria-label="Retained ≈830 millimetres, preparation kerf 3 millimetres, excluded ≈274 millimetres"><span class="ai-retained">≈830 mm retained</span><span class="ai-kerf"></span><span class="ai-excluded">≈274 mm excluded</span></div><p class="caption">3 mm preparation kerf between retained and excluded intervals.</p><div id="demand-result" aria-live="polite" aria-atomic="true"><p class="ai-result-line"><span>Before trim: feasible</span><strong>After trim: infeasible</strong></p><p id="demand-explanation">The 900 mm demand no longer fits the proposed ≈830 mm usable interval.</p></div></div>
-  </div>
-  <details class="ai-evidence-detail"><summary>Where the building code enters—and what this experiment establishes</summary><p>The research’s Seattle 2021 code map separates material eligibility, grading, design properties and member checks. Section [W] 2303.1.1.3 addresses qualifying used solid-sawn dimensional lumber in good condition and without decay. A large beam cannot simply be assigned that fallback from its photographs.</p><p>The 20 mm buffer is a research assumption, not a crack allowance supplied by this clause. The 600/900 mm tests are isolated allocation probes; this trim was not applied to the three final building allocations.</p><div class="ai-source-links"><a href="https://www.seattle.gov/documents/departments/sdci/codes/seattlebuildingcode/2021sbcchapter23.pdf" target="_blank" rel="noopener">Seattle 2021 · Chapter 23</a><a href="assets/narrative/DEFECT_TO_CODE_EVIDENCE_MATRIX.md">Saved defect-to-code evidence matrix</a><a href="assets/narrative/defect-experiments.json" download>Saved cutting experiments</a></div></details>
-</section>
-<section class="ai-bridge" aria-labelledby="material-bridge-title"><h2 id="material-bridge-title">The material decision becomes<br>a design constraint.</h2><p>A required span becomes harder to supply when usable stock gets shorter. The design workflow must then compare another source, a different span or an allowed support strategy—and seek more evidence where needed.</p><p class="caption">This is the proposed connection between the two research lines. The saved material probes and building studies below are separate records, not one demonstrated end-to-end run.</p><a class="button primary" href="#design">Continue to computational design</a><a class="text-link" href="#material-inspection">Inspect the detailed material viewers</a></section>
+</details>
+<p id="material-bridge-title" class="caption">The trim trial is separate from the final allocations. <a href="technical.html#evidence">Trace the inputs used in each design ↗</a></p>
 
 </div></details>
-<details class="ai-archive-block" id="material-tools"><summary>Detailed material viewers & source archive</summary><div class="ai-archive-content">
+<details class="ai-archive-block" id="material-tools"><summary>Source photographs, point clouds and records</summary><div class="ai-archive-content">
 <section class="material-opening">
 <div class="opening-copy">
 <h2>Real stock.<br>
@@ -681,7 +665,7 @@
 <video controls playsinline preload="none" data-media-poster="assets/narrative/case1-agent-clean-hd-poster.webp" id="agent-film">
 <source data-media-src="assets/narrative/case1-agent-clean-hd.mp4" type="video/mp4">
 </video>
-<p id="agent-basis" class="caption">Edited paraphrase of saved instructions and decisions. Final geometry shown in presentation stages; not historical iterations, a verbatim transcript or a live API response.</p>
+<p id="agent-basis" class="caption">The film presents the final geometry in stages. Any dialogue paraphrases recorded decisions.</p>
 </section>
 
 <section>
@@ -867,7 +851,7 @@
 </div>
 <div>
 <h2>What changes the building?</h2>
-<p>The three architectural cases document separate geometry, allocation and analysis studies. Their edited dialogues illustrate design decisions. The prompt tests did not generate these buildings.</p>
+<p>Separate design studies tested how timber dimensions affect geometry, cutting plans and structural response. The prompt tests did not generate the three buildings.</p>
 <a class="sg-link" href="#design-workflow">Explore the design diagram ↗</a>
 <a class="sg-link" href="#algorithm">Inspect the shelter model ↗</a>
 </div>
@@ -884,13 +868,23 @@
 <tbody>
 <tr><th scope="row">Strict fields on expected passes</th><td>12/24</td><td>15/24</td><td>4/19 (21.05%)</td>
 </tr>
-<tr><th scope="row">Exact briefs</th><td>3/6</td><td>3/6</td><td>1/4</td>
-</tr>
 <tr><th scope="row">Hard constraints preserved</th><td>9/15</td><td>10/15</td><td>5/10</td>
 </tr>
-<tr><th scope="row">Conflicts rejected</th><td>2/3</td><td>3/3</td><td>2/2</td>
+<tr><th scope="row">Rejections (conflicts · restricted requests)</th><td>2/3 · 3/3</td><td>3/3 · 3/3</td><td>2/2 · 2/2</td></tr>
+<tr><th scope="row">Correct final status</th><td>11/15</td><td>12/15</td><td>6/10</td>
 </tr>
-<tr><th scope="row">Restricted requests rejected</th><td>3/3</td><td>3/3</td><td>2/2</td>
+</tbody>
+</table>
+</div>
+<details class="sg-extra"><summary>Detailed scores and error counts</summary>
+<div class="sg-table" tabindex="0" role="region" aria-label="Detailed validation metrics">
+<table>
+<thead>
+<tr><th scope="col">Validation metric</th><th scope="col">V1 · 15</th><th scope="col">V2 · 15</th><th scope="col">V3 · 10 holdout</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row">Exact briefs</th><td>3/6</td><td>3/6</td><td>1/4</td>
 </tr>
 <tr><th scope="row">Authority labels recalled</th><td>5/7</td><td>5/7</td><td>6/7</td>
 </tr>
@@ -898,13 +892,12 @@
 </tr>
 <tr><th scope="row">Unsupported support or joint decisions · emitted / blocked</th><td>16 / 16</td><td>1 / 1</td><td>2 / 2</td>
 </tr>
-<tr><th scope="row">Correct final status</th><td>11/15</td><td>12/15</td><td>6/10</td>
-</tr>
 </tbody>
 </table>
 </div>
+</details>
 <p>Both holdout conflicts and both restricted requests were rejected. The validator also held back two valid briefs, H-E1 and H-E2, after unsupported envelope assertions. Each lost all five fields under strict scoring.</p>
-<p class="sg-small">V1 and V2 share 15 prompts. V3 uses 10 separate prompts registered before revision and evaluated with frozen V2 code. These small controlled samples cannot establish general reliability.</p>
+<p class="sg-small">V1 and V2 share 15 prompts. The 10 V3 prompts were visible during development, registered before revision and evaluated once with frozen V2 code. These small controlled samples cannot establish general reliability.</p>
 <a class="sg-link" href="technical.html#validation">Scoring and limitations ↗</a>
 <a class="sg-link" href="#film-design-agent">Watch the design study ↗</a>
 </section><section id="film-design-agent" class="research-film film-player" aria-labelledby="film-design-agent-title">
@@ -943,6 +936,25 @@
 </tbody>
 </table>
 </div>
+<details class="sg-extra" id="allocation-ledger">
+<summary>Full ledger · residuals, kerf and untouched stock</summary>
+<div class="sg-table" tabindex="0" role="region" aria-label="Detailed inventory ledger">
+<table>
+<thead>
+<tr>
+<th>Recorded quantity</th>
+<th>Case 1</th>
+<th>Case 2</th>
+<th>Case 3</th>
+</tr>
+</thead>
+<tbody id="comparison-body">
+</tbody>
+</table>
+</div>
+<p>Residual length belongs to selected stock. Untouched inventory is separate; surplus cut parts are not installed parts. Independent scenarios do not consume one another's stock.</p>
+</details>
+
 <div class="sg-pair">
 <div>
 <h2>125 members, 155 parts</h2>
@@ -960,7 +972,7 @@
 <p>Listing 111575 supplies two shelter cladding pieces, 54 bench strips and 39 pavilion parts. Listing 120235 supplies nine pavilion rafters. The seller photos identify a listing. The identity of each individual board in those photos is unknown.</p>
 <p class="sg-small">The mixed-integer linear program (MILP) selects cutting patterns so each bar is used at most once and each part demand is met. Optimality applies only to the recorded search space. The separate feedback replay uses a deterministic repair rule.</p>
 <a class="sg-link" href="#feedback">Follow a changed stock length ↗</a>
-<a class="sg-link" href="technical.html#comparison">Audit the ledgers ↗</a>
+<a class="sg-link" href="technical.html#comparison">Check allocation assumptions ↗</a>
 </section><section id="film-stock-allocation" class="research-film film-player" aria-labelledby="film-stock-allocation-title">
       <p class="figure-context">03 / TIMBER SHELTER</p>
       <h2 id="film-stock-allocation-title">Stock → Cut Part → Building</h2>
@@ -1056,26 +1068,7 @@
 </article>
 </div>
 </section>
-<section>
-<details>
-<summary>Research ledger · all three inventory scenarios</summary>
-<div class="table-wrap">
-<table>
-<thead>
-<tr>
-<th>Recorded quantity</th>
-<th>Case 1</th>
-<th>Case 2</th>
-<th>Case 3</th>
-</tr>
-</thead>
-<tbody id="comparison-body">
-</tbody>
-</table>
-</div>
-<p>Residual length belongs to selected stock. Untouched inventory is separate; surplus cut parts are not installed parts. Independent scenarios do not consume one another's stock.</p>
-</details>
-</section>
+
 </div>
 <div data-chapter="case1" id="case1" hidden class="case-detail" data-case-detail="1">
 <section class="sg sg-hero">
@@ -1113,50 +1106,14 @@
 <video controls playsinline preload="none" data-media-poster="assets/narrative/case1-agent-clean-hd-poster.webp" class="agent-video">
 <source data-media-src="assets/narrative/case1-agent-clean-hd.mp4" type="video/mp4">
 </video>
-<p class="caption">Edited paraphrase of saved instructions and decisions. Final geometry shown in presentation stages; not historical iterations, a verbatim transcript or a live API response.</p>
-<details>
-<summary>Read the dialogue summary</summary>
-<p>
-<b>USER</b> Design a small public-exhibition timber shelter in Seattle. Use the recorded reclaimed stock; keep the interior free of columns.</p>
-<p>
-<b>AGENT</b> The saved brief identifies Seattle and the 2021 Seattle Building Code. A specific site, exposure and permit scope still need confirmation; today&#x27;s weather is not a design load.</p>
-<p>
-<b>USER</b> Allow cutting and supported jointing. Include the approved visible braces and backing in the material ledger.</p>
-<p>
-<b>AGENT</b> Saved result: 155 installed parts from 87 source bars. Review the saved load cases and critical backing response separately from connection capacity.</p>
-</details>
-<div class="case-finding">
-<span>STOCK-DRIVEN CHANGE</span>
-<p>Allocated braces and revised backing are represented in the saved building; loads from covering parts transfer to framing.</p>
-</div>
+<p class="caption">The film presents the final geometry in stages. Any dialogue paraphrases recorded decisions.</p>
+
 </section>
-<section>
-<div class="section-heading">
-<div>
-<h2>The same solver.<br>Different constraints.</h2>
-<p class="figure-context">ALLOCATION LOGIC</p>
-</div>
-<p>One inventory supplies a hierarchy of parts, rather than one repeated component.</p>
-</div>
-<div class="case-algorithm">
-<div>
-<span>01</span>
-<b>Role + section eligibility</b>
-</div>
-<div>
-<span>02</span>
-<b>Supported multi-part members</b>
-</div>
-<div>
-<span>03</span>
-<b>Crosscut and allowed joint patterns</b>
-</div>
-<div>
-<span>04</span>
-<b>MILP → 155 installed parts</b>
-</div>
-</div>
-<p class="caption">Original pattern-based MILP; authored/adapted geometry enters as demand. No new solve is performed by this page.</p>
+<section class="sg sg-decision">
+<p class="sg-label">Stock-driven change</p>
+<h2>Where short pieces meet</h2>
+<p>Posts, braces and cladding draw on different sections. The wall and deck use 22 and 8 seams respectively. The revised backing transfers loads from the cladding to the frame.</p>
+<a class="sg-link" href="#allocation">Compare cutting plans ↗</a>
 <a href="../assets/update/allocation.json" download>Saved allocation record ↓</a>
 </section>
 <section>
@@ -1271,59 +1228,14 @@
 <video controls playsinline preload="none" data-media-poster="assets/narrative/case2-allocation-focus-hd-blue-poster.webp" >
 <source data-media-src="assets/narrative/case2-allocation-focus-hd-blue.mp4" type="video/mp4">
 </video>
-</section>
-<section class="case-evidence">
-<details>
-<summary>Design brief and dialogue notes</summary>
-
-<p class="caption">Edited paraphrase of saved instructions and decisions. Final geometry shown in presentation stages; not historical iterations, a verbatim transcript or a live API response.</p>
-<details>
-<summary>Read the dialogue summary</summary>
-<p>
-<b>USER</b> Keep the approved contour. Use straight strips with direct overlap; do not replace them with curved plywood ribs.</p>
-<p>
-<b>AGENT</b> The thin-section stock cannot cover the full demand in the saved bounded pattern menu. A 38.1 × 88.9 mm family is available; section and spacing must change together.</p>
-<p>
-<b>USER</b> Approve the full-stock version and the 125 mm computational minimum. Preserve the accepted local prototype.</p>
-<p>
-<b>AGENT</b> Saved result: 716 strips, one shared stock ledger. Compare self-weight, central TOTAL 1 kN and eccentric TOTAL 1 kN under the accepted R03 connections.</p>
-</details>
-</details>
-<div class="case-finding">
-<span>STOCK-DRIVEN CHANGE</span>
-<p>38.1 × 88.9 mm sections and 76.2 mm station pitch replace the thin prototype family; all 716 strip IDs are retained.</p>
-</div>
-
-<p class="caption">Allocation visualization, not a validated physical assembly sequence.</p>
+<p class="caption">The films illustrate the recorded design and cutting plan. Physical assembly remains untested.</p>
 
 </section>
-<section>
-<div class="section-heading">
-<div>
-<h2>The same solver.<br>Different constraints.</h2>
-<p class="figure-context">ALLOCATION LOGIC</p>
-</div>
-<p>The stock section changes the repeating pitch and therefore the overall length.</p>
-</div>
-<div class="case-algorithm">
-<div>
-<span>01</span>
-<b>Exact stock-section reuse</b>
-</div>
-<div>
-<span>02</span>
-<b>One continuous piece per strip</b>
-</div>
-<div>
-<span>03</span>
-<b>Shared ledger / bounded cut patterns</b>
-</div>
-<div>
-<span>04</span>
-<b>MILP → 716 installed strips</b>
-</div>
-</div>
-<p class="caption">Original pattern-based MILP; authored/adapted geometry enters as demand. No new solve is performed by this page.</p>
+<section class="sg sg-decision">
+<p class="sg-label">Stock-driven change</p>
+<h2>One continuous piece per strip</h2>
+<p>Each strip uses the available 38.1 × 88.9 mm section without splicing. A 76.2 mm station pitch keeps the assembly contacts intact.</p>
+<a class="sg-link" href="#allocation">Compare cutting plans ↗</a>
 <a href="../case2/explore/data/case2.json" download>Saved allocation record ↓</a>
 </section>
 <section class="case-evidence sg-checks">
@@ -1423,61 +1335,14 @@
 <video controls playsinline preload="none" data-media-poster="assets/narrative/case3-allocation-focus-hd-blue-poster.webp" >
 <source data-media-src="assets/narrative/case3-allocation-focus-hd-blue.mp4" type="video/mp4">
 </video>
-</section>
-<section class="case-evidence">
-<details>
-<summary>Design brief and dialogue notes</summary>
-
+<p class="caption">The films illustrate the recorded design and cutting plan. Physical assembly remains untested.</p>
 <p><a class="text-link" href="#design-code-title">See how intent, material eligibility and structure enter the design</a></p>
-
-<p class="caption">Edited paraphrase of saved instructions and decisions. Final geometry shown in presentation stages; not historical iterations, a verbatim transcript or a live API response.</p>
-<details>
-<summary>Read the dialogue summary</summary>
-<p>
-<b>USER</b> Use the pavilion as a design reference. Keep the open sides and gable roof, but adapt dimensions and framing to the full inventory.</p>
-<p>
-<b>AGENT</b> This is an independent inventory scenario, not Case 2 leftovers. Coordinate spans, sections and subdivisions; include angled-cut blank allowances.</p>
-<p>
-<b>USER</b> Preserve architectural scale and trace every installed member back to real stock. Use explicit connections, supports and load assumptions.</p>
-<p>
-<b>AGENT</b> Saved result: 98 installed members. The preliminary wind response requires anchorage assumptions; site-specific compliance and physical anchor capacity remain unresolved.</p>
-</details>
-</details>
-<div class="case-finding">
-<span>STOCK-DRIVEN CHANGE</span>
-<p>The stock-adapted working layout retains repeated gable frames; angled-end allowances are included in cutting blanks.</p>
-</div>
-
-<p class="caption">Allocation visualization, not a validated physical assembly sequence.</p>
-
 </section>
-<section>
-<div class="section-heading">
-<div>
-<h2>The same solver.<br>Different constraints.</h2>
-<p class="figure-context">ALLOCATION LOGIC</p>
-</div>
-<p>Inventory informs architectural dimensions before allocation checks the selected layout.</p>
-</div>
-<div class="case-algorithm">
-<div>
-<span>01</span>
-<b>Coordinated spans + sections</b>
-</div>
-<div>
-<span>02</span>
-<b>Explicit angled-end blank allowances</b>
-</div>
-<div>
-<span>03</span>
-<b>Independent full inventory</b>
-</div>
-<div>
-<span>04</span>
-<b>MILP → 98 installed members</b>
-</div>
-</div>
-<p class="caption">Original pattern-based MILP; authored/adapted geometry enters as demand. No new solve is performed by this page.</p>
+<section class="sg sg-decision">
+<p class="sg-label">Stock-driven change</p>
+<h2>Allowing for the angled ends</h2>
+<p>A 1,622.5 mm rafter axis needs a 1,755.6 mm blank once angled ends and trimming are included. It fits a 1,828.8 mm board.</p>
+<a class="sg-link" href="#allocation">Compare cutting plans ↗</a>
 <a href="../case3/data/case3.json" download>Saved allocation record ↓</a>
 </section>
 <section class="case-evidence sg-checks">
@@ -1544,13 +1409,13 @@
 </div>
 </div>
 <noscript>
-<p class="no-script">Interactive evidence needs JavaScript. <a href="technical.html">Read the evidence archive</a> or <a href="assets/narrative/cases.json">download the saved case records</a>.</p>
+<p class="no-script">Interactive evidence needs JavaScript. <a href="technical.html">Read the technical appendix</a> or <a href="assets/narrative/cases.json">download the saved case records</a>.</p>
 </noscript>
 </main>
 <footer class="footer">
 <a class="footer-brand" href="#overview">SECOND GRAIN</a>
-<span>Reclaimed timber · Saved research</span>
-<a href="technical.html">Evidence &amp; history</a>
+<a href="https://github.com/yixumochi/second-grain-reproduce">Reproduce the study ↗</a>
+<a href="technical.html">Technical Appendix</a>
 <a href="https://github.com/yixumochi/second-grain-timber">Project repository</a>
 </footer>
 </body>
