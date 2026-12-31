@@ -22,7 +22,11 @@
   const memberLink=(i,id,title)=>`<a data-rx-member="${id}" href="#stock-case${i}">${title} ↗</a>`;
   document.addEventListener('click',event=>{
     const link=event.target.closest('[data-rx-member]');
-    if(link && !event.ctrlKey && !event.metaKey && !event.shiftKey) get(link.hash.slice(1)).dataset.member=link.dataset.rxMember;
+    if(link && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+      const view=get(link.hash.slice(1));
+      view.dataset.member=link.dataset.rxMember;
+      view.toggleAttribute('data-trace-stock',Boolean(link.closest('#comparison')));
+    }
   });
   function fir({trace,stock}){
     const el=get('fir-trace');
@@ -41,7 +45,7 @@
     const [L,W,T]=stock;
     const plans=[
       ['Keep the 900 mm entrance clear and use whole lengths.','Shift the floor joints and support each seam.','One uncut sill','1 × 1,665 mm · full section'],
-      ['Keep the seat curve and all 80 profiles.','Tighten the spacing to 64 mm and retain the contacts.','Twelve seat pieces','2 strips · 69.85 × 32 mm · 6 cuts each'],
+      ['Keep the seat curve and all 80 profiles.','Tighten the spacing to 64 mm and retain the contacts.','Twelve bench pieces','2 strips · 69.85 × 32 mm · 6 pieces each'],
       ['Keep both ends open and the eaves at 2,300 mm.','Split the posts and shorten both bays to 1,443 mm.','A belt and a beam','1,478 × 85 and 1,443 × 90 mm · 35 mm thick']
     ];
     function show(k){

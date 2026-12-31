@@ -50,7 +50,11 @@
       z.fill(-Infinity);ids.fill(-1);
       const pixels=buffer.data;pixels.fill(0);
       const cs=Math.cos(yaw),sn=Math.sin(yaw),up=Math.sin(pitch),forward=Math.cos(pitch);
-      const layers=layer?d.members.map(layer):null;
+      // In segment view, draw the linked pieces in front of the translucent context.
+      // Use the same ordering for picking so hidden pieces stay selectable on rotation.
+      const related=canvas.trace;
+      const layers=related?d.members.map(m=>m===selection?2:related.has(m)?1:0)
+        :layer?d.members.map(layer):null;
       const points=pts.map(([x,y,v])=>{
         const depth=y*cs-x*sn;
         return [x*cs+y*sn,-depth*up-v*forward,v*up-depth*forward];
@@ -69,7 +73,7 @@
         for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){
           const px=x-a[0],py=y-a[1],u=(px*ey-py*ex)/det,v=(py*dx-px*dy)/det;
           if(u<0||v<0||u+v>1.0000001)continue;
-          const depth=(layer?layers[id]*20000:0)+a[2]+u*(b[2]-a[2])+v*(c[2]-a[2]),j=y*w+x;
+          const depth=(layers?layers[id]*20000:0)+a[2]+u*(b[2]-a[2])+v*(c[2]-a[2]),j=y*w+x;
           if(z[j]>depth)continue;
           z[j]=depth;ids[j]=id;
           const k=j*4;
@@ -84,13 +88,14 @@
             pixels[k+1]=color[1]+mix*(250-color[1]);
             pixels[k+2]=color[2]+mix*(246-color[2]);
           }
-          pixels[k+3]=layer&&layers[id]===0?78:255;
+          pixels[k+3]=layers&&layers[id]===0?78:255;
         }
       }
       for(let j=0;j<points.length/8;j++){
         const m=d.members[j],id=j;
         if(!visible.has(m))continue;
-        const rgb=paint?paint(m):canvas.evidence&&m!==selection?({A:[44,126,119],B:[111,123,174],C:[206,152,77]})[m.cuts[0].grade]:m===selection?[255,167,30]:m.cuts.length?[36,69,255]:[209,190,170];
+        const rgb=related?.has(m)?(m===selection?[255,116,16]:[255,166,58])
+          :paint?paint(m):canvas.evidence&&m!==selection?({A:[44,126,119],B:[111,123,174],C:[206,152,77]})[m.cuts[0].grade]:m===selection?[255,167,30]:m.cuts.length?[36,69,255]:[209,190,170];
         for(const [a,b,c,e] of faces){
           const [A,B,C,E]=[a,b,c,e].map(k=>points[8*j+k]);
           const u=B.map((v,i)=>v-A[i]),v=E.map((v,i)=>v-A[i]);
@@ -205,7 +210,33 @@ el('.pw-bear').onclick=()=>{layer=!layer;el('.pw-bear').textContent=layer?'Hide 
     const q=s=>root.querySelector(s), role=q('.cs-tools select'),input=q('input'),list=q('.cs-step select'),info=q('.cs-info');
     const species=q('.pw-species');
     let status=0,rows,current,term='';
-    const scene=model(q('canvas'),d,m=>inspect(m));
+    const canvas=q('canvas'),scene=model(canvas,d,m=>inspect(m));
+    const grade=q('[data-grade-map]'),legend=q('.confidence53 small'),normalLegend=legend.textContent;
+    const trace=document.createElement('button');
+    trace.type='button';
+    trace.dataset.traceToggle='';
+    grade.before(trace);
+    let tracing=false;
+    function updateTrace(m){
+      const id=m?.cuts[0]?.id;
+      const group=tracing&&id?rows.filter(part=>part.cuts.some(c=>c.id===id)):null;
+      canvas.trace=group?new Set(group):null;
+      trace.disabled=!id;
+      trace.setAttribute('aria-pressed',String(Boolean(group)));
+      trace.textContent=group?id+' · '+group.length+(group.length===1?' part':' parts')+' ×':'Trace segment';
+      legend.textContent=group?'Orange · same segment in this view. Other members fade.':normalLegend;
+    }
+    function showGrades(on){
+      canvas.evidence=on;
+      grade.setAttribute('aria-pressed',String(on));
+      grade.textContent=on?'Show allocation':'Show evidence grades';
+    }
+    trace.onclick=()=>{
+      tracing=!tracing;
+      if(tracing)showGrades(false);
+      updateTrace(current);
+      scene.update(rows,current);
+    };
     if(d.assigned!==d.total||members.some(m=>!m.cuts.length)) throw Error('Incomplete order must return to form');
     // One allocated face at a time. The source segment includes preparation and kerf.
 function drawCut(m){
@@ -240,7 +271,7 @@ function drawCut(m){
 function inspect(m){
       q('.cut53').hidden=!m||i===1;
       if(i!==1&&m)drawCut(m);
-      current=m;scene.update(rows,m);
+      current=m;updateTrace(m);scene.update(rows,m);
       for(const b of root.querySelectorAll('[data-step]'))b.disabled=rows.length<2;
       if(!m){info.textContent='No matching members.';return;}
       list.value=m.id;
@@ -278,23 +309,25 @@ function inspect(m){
       if(!button)return;
       const b=button.dataset;
       if('gradeMap' in b){
-        const canvas=q('canvas');canvas.evidence=!canvas.evidence;
-        button.setAttribute('aria-pressed',String(canvas.evidence));button.textContent=canvas.evidence?'Show allocation':'Show evidence grades';
+        tracing=false;updateTrace(current);showGrades(!canvas.evidence);
         scene.update(rows,current);
       }
-      if('reset' in b){scene.reset();if(species)species.value='';status=0;input.value=role.value='';current=null;filter();}
+      if('reset' in b){tracing=false;scene.reset();if(species)species.value='';status=0;input.value=role.value='';current=null;filter();}
       if('status' in b){status=Number(b.status);filter();}
       if(b.step)inspect(rows[(rows.indexOf(current)+rows.length+Number(b.step))%rows.length]);
     };
     filter();
     return ()=>{if(species&&(root.dataset.member||root.dataset.find))species.value='';if(root.dataset.member){
       const id=root.dataset.member;delete root.dataset.member;
+      tracing=root.hasAttribute('data-trace-stock');
+      root.removeAttribute('data-trace-stock');
+      if(tracing)showGrades(false);
       const match=members.find(m=>m.id===id);
       const requested=root.dataset.ledgerRole;
       delete root.dataset.ledgerRole;
       status=0;role.value=match&&roleKey(i,match)===requested?requested:'';input.value='';filter();
       if(match)inspect(match);
-    } else if(root.dataset.find){status=0;role.value='';input.value=root.dataset.find;delete root.dataset.find;filter();}};
+    } else if(root.dataset.find){tracing=false;status=0;role.value='';input.value=root.dataset.find;delete root.dataset.find;filter();}};
   }
   async function activate(){
     const root=document.querySelector('.case-detail:not([hidden]) .cs');

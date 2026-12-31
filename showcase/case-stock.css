@@ -87,5 +87,5 @@
 .brief-panel:not([hidden]),.cs-response{grid-template-columns:minmax(0,1fr);gap:20px}
 .cs-choices :is(a,button){flex:1;padding:11px 4px;font-size:13px;text-align:center}
 .cs-response .cs-stage canvas{height:225px}
-.cs-tools input::placeholder{color:transparent}
+.cs-tools input::placeholder{color:#596481;font-size:12px}
 }
