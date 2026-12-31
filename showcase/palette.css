@@ -1,0 +1,50 @@
+/* The cover and navigation inherit the portfolio colours from blueprint.css. */
+:root {
+  --number: var(--portfolio-blue);
+  --rule: var(--line);
+  --focus: var(--portfolio-blue);
+}
+
+/* Strong titles mark chapter starts. Readings and captions stay quieter. */
+main > div > .sg, .sg .brief-copy p,
+.sg .sg-lead p, .sg .sg-grid p, .sg .sg-outcome dt,
+.sg .sg-film figcaption, .sg .sg-film figcaption span, .sg .brief-meta,
+.sg .brief-check, .sg .cs-response, #feedback .r-tables, #feedback .r-doc,
+#patchwork, .case-detail .cs, .mp-page, #film-screen { color: var(--ink); }
+.sg .sg-label, .sg .sg-film figcaption a, .sg .load-report .r-member,
+#feedback .r-tables :is(a,button), .mp-tabs a[aria-current=true],
+.mp-actions :is(a,button), .decision summary u, .decision a,
+#patchwork a, .cs .cs-source span, .cs details summary, .cs .cs-stage button {
+  color: var(--portfolio-blue);
+}
+.sg .sg-outcome dd, .sg .load-report h2, #patchwork .pw-ratio,
+.cs .cs-tag, .cs .cs-toggle strong, .decision summary b { color: var(--number); }
+.sg .sg-grid a h2, .cs .cs-head h2, .da-top strong {color:var(--portfolio-blue)}
+.sg .sg-grid a:hover h2 {text-decoration:underline;text-underline-offset:.12em}
+.cs-head, .cs-grid, .cs-links, .cs .cs-source, .brief-check, .brief-meta,
+.mp-toolbar, .decision, .cs-choices { border-color: var(--rule); }
+.cs .cs-tools :is(input,select), .cs .cs-step :is(button,select) {
+  border-color: #a5b0bd;
+}
+.cs .cs-step button:hover { color:white; }
+.cs .cs-stage button:hover { color: white; }
+.mp-toolbar :is(button,a):is(:hover,:focus-visible) { color: white; }
+.decision label span {border-color:#a5b0bd}
+.mp-mobile > a, .sg .cs-choices :is(button,a):not([aria-current=true],[aria-pressed=true]) {color:var(--ink)}
+.sg .cs-choices :is(button,a):not([aria-current=true],[aria-pressed=true]):hover {color:var(--focus)}
+
+/* Stock filters and captions are neutral. Keep link, grade and evidence colours. */
+#available-stock .av, .av .av-filters :is(input,select),
+.ms .ms-heading p, .ms .ms-grading, .ms .ms-fork,
+.ms .ms-story, .ms .ms-fit-count, .ms .ms-bar h2 {color:var(--ink)}
+.av .av-total, .ms .ms-item .ms-id {color:var(--number)}
+.av .av-heading, .ms .ms-flow, .ms .ms-grading {border-color:var(--rule)}
+
+/* Give the model filters room for the selected label on narrow displays. */
+@media (max-width: 850px) {
+  #stock-case1 .cs-tools select {flex:1 1 42%}
+  #stock-case1 .cs-tools input {flex:1 1 100%}
+}
+@media (max-width: 430px) {
+  #stock-case1 .cs-tools select {flex-basis:100%}
+}

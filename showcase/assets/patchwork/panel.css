@@ -1,0 +1,17 @@
+#patchwork{color:var(--portfolio-blue);padding-block:32px}
+#patchwork .sg-lead{margin-bottom:14px}
+#patchwork h2{font:normal clamp(25px,3.3vw,54px)/1.07 Arial,sans-serif;letter-spacing:-.05em}
+#patchwork :is(button,p,small,details,a){font:16px/1.4 Arial,sans-serif;color:inherit}
+#patchwork .pw-choices{display:flex;gap:8px 18px;flex-wrap:wrap;margin-bottom:20px}
+#patchwork button{background:transparent;border:1px solid transparent;border-bottom-color:currentColor;border-radius:0;cursor:pointer;padding:4px 0}
+#patchwork button[aria-pressed=true],#patchwork .pw-bear{color:white;background:#001eff;padding:4px 10px}
+#patchwork .pw-layout{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(230px,1fr);gap:4vw}
+#patchwork .pw-map{width:100%;max-height:60vh;background:#eeeae3}
+#patchwork .pw-map rect[data-id]:hover,#patchwork .pw-map rect[data-id]:focus{stroke:#001eff;stroke-width:6}
+#patchwork aside>*{margin-bottom:16px}
+#patchwork small{display:block;max-width:44ch;margin:16px 0;font-size:14px}
+#patchwork summary{cursor:pointer}
+#patchwork a{text-decoration:underline;text-underline-offset:4px}
+#stock-case1 .cs-tools{display:flex;flex-wrap:wrap;gap:10px}
+#stock-case1 .cs-tools>*{max-width:100%;min-width:0}
+@media(max-width:760px){#patchwork .pw-layout{grid-template-columns:minmax(0,1fr)}#patchwork .pw-choices{gap:5px 10px}#patchwork button{font-size:14px}#stock-case1 .cs-tools input{width:100%}}

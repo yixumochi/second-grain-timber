@@ -1,0 +1,9 @@
+button.hold56{display:inline-flex;align-items:center;border:0;background:transparent;color:#001eff;font:inherit;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#stock-hold{box-sizing:border-box;color:#19233b;background:#faf8f0;width:min(490px,92vw);max-height:85dvh;overflow:auto;margin:auto;padding:clamp(20px,4vw,34px);border:1px solid #001eff;font:16px/1.45 Arial,sans-serif}
+#stock-hold::backdrop{background:rgba(24,31,72,.29)}
+#stock-hold button{float:right}
+#stock-hold h2{color:#001eff;font:normal clamp(21px,3vw,28px)/1.12 Arial,sans-serif;margin:20px 0}
+#stock-hold p{font:inherit;margin:14px 0}
+#stock-hold a{color:#001eff;font-size:15px}
+#stock-hold small{color:#001eff;letter-spacing:.08em}
+@media(max-width:680px){.da-top button.hold56{font-size:13px}}
