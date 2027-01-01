@@ -4,18 +4,34 @@
   gap:clamp(12px,2.1vh,24px);
   padding-block:18px;
 }
-#cover .project-cover-caption {padding-top:0}
+#cover .project-cover-caption {padding-top:0;flex-wrap:wrap;container-type:inline-size}
 #cover .project-cover-caption a {color:inherit;text-underline-offset:4px}
 #cover .project-cover-caption a:hover {color:white}
-#cover .study-frames:not([hidden]) {display:flex;gap:clamp(10px,1.6vw,26px);align-items:baseline}
+#cover .opening-actions,.fusion60 .fusion-films {
+  display:flex;align-items:baseline;gap:8px clamp(14px,1.8vw,30px);flex-wrap:wrap;
+}
+[data-watch="fir-fusion"] {
+  cursor:pointer;color:inherit;background:none;border:0;font:inherit;
+  padding:8px 0;margin:-8px 0;white-space:nowrap;
+  text-decoration:underline;text-underline-offset:4px;
+}
+[data-watch="fir-fusion"] span {display:inline-block;font-size:.8em;margin-right:.2em}
+#cover [data-watch="fir-fusion"]:hover {color:white}
+.fusion60 [data-watch="fir-fusion"] {font:500 14px/1.4 Arial,sans-serif;color:var(--rxb)}
+.fusion60 [data-watch="fir-fusion"]:hover {text-decoration-thickness:2px}
+#cover .study-frames:not([hidden]) {display:flex;gap:clamp(8px,2cqi,24px);align-items:baseline}
 #cover .study-frames button {
   color:inherit;cursor:pointer;font:inherit;background:none;border:0;
   padding:8px 0;margin:-8px 0;white-space:nowrap;text-underline-offset:4px;
 }
 #cover .study-frames button:is(:hover,[aria-pressed=true]) {color:white;text-decoration:underline}
 #cover .study-frames button[aria-pressed=true] {font-weight:bold}
-@media(max-width:650px){
+@media(max-width:760px){
+  #cover .opening-actions {width:100%;justify-content:space-between;gap:6px}
   #cover .study-frames:not([hidden]) {justify-content:space-between}
+}
+@container (max-width:340px){
+  #cover .opening-actions {font-size:min(1em,12px)}
 }
 #cover .opening-film {min-width:0}
 #cover .opening-track {
@@ -60,7 +76,7 @@
   #cover #sg-loop {aspect-ratio:5/6}
   #cover .opening-track {grid-template-columns:1.15fr 1.05fr .9fr 1.1fr auto;gap:6px}
   #cover .opening-track button {font-size:clamp(10px,2.95vw,15px);min-height:40px}
-  #cover .project-cover-caption {display:grid;gap:7px;font-size:clamp(13px,3.65vw,17px)}
+  #cover .project-cover-caption {display:grid;grid-template-columns:minmax(0,1fr);gap:16px;font-size:clamp(13px,3.65vw,17px)}
   #cover #opening-play {min-width:4.2em}
   #cover #opening-play::before {margin-right:.3em}
 }

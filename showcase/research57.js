@@ -78,7 +78,12 @@
       </div><div class="rx-specimen"></div></div>
       <p class="rx-under">Seller photos and labels from Earthwise Salvage. Screening used listed sizes and excluded C. Six B boards are too few to generalise. We have no field measurements of yield, strength or crack depth.</p>
       <section class="rx-detail fusion60"><small>My method &nbsp; / &nbsp; Input order</small><h3>How I combine six VGGT predictions</h3>
-        <div class="rx-controls"><div class="trees"></div><a href="#ms-fusion">Point cloud replay ↗</a></div>
+        <div class="rx-controls"><div class="trees"></div>
+          <div class="fusion-films">
+            <button type="button" data-watch="fir-fusion" aria-haspopup="dialog" aria-controls="film-screen"><span aria-hidden="true">▶</span> Fir 120452 · VGGT film · 0:18</button>
+            <a href="#ms-fusion">Maple 111530 · Point cloud replay ↗</a>
+          </div>
+        </div>
         <div class="weights60"><span>First image</span><b>Main ×2</b><b>Neutral ×1</b><b>Other ×0.25</b><span>→ weighted surface</span></div>
         <div class="rx-matrix"></div><div class="rx-rule"></div>
         <div class="rx-pair rx-notes"><div><small>Pretrained models</small><p>SAM 2.1 isolates timber. VGGT predicts depth from the RGB photos. I register matching pixels across input orders.</p></div>

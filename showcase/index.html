@@ -33,7 +33,7 @@
 <script defer src="assets/material-stock/trim.js"></script>
 <script defer src="stock-evidence.js"></script>
 <link rel="stylesheet" href="stock-maps.css?v=52">
-<script defer src="stock-maps.js?v=66"></script><link rel="stylesheet" href="assets/patchwork/panel.css">
+<script defer src="stock-maps.js?v=67"></script><link rel="stylesheet" href="assets/patchwork/panel.css">
 <link rel="stylesheet" href="palette.css?v=54-blue">
 <link rel="stylesheet" href="study53.css?v=54-blue">
 <script defer src="study53.js?v=53"></script>
@@ -45,10 +45,10 @@
 <link rel="stylesheet" href="research57.css">
 <link rel="stylesheet" href="folio58.css?v=59">
 <script defer src="folio58.js?v=64"></script>
-<script defer src="research57.js?v=65"></script>
+<script defer src="research57.js?v=67"></script>
 <link rel="stylesheet" href="evidence60.css?v=64">
 <script defer src="evidence60.js?v=62"></script>
-<link rel="stylesheet" href="opening.css?v=66">
+<link rel="stylesheet" href="opening.css?v=67">
 </head>
 <body>
 <a class="skip" href="#main">Skip to research</a>
@@ -83,15 +83,15 @@
     <div class="opening-film">
       <a class="project-cover-entry" href="#comparison" aria-label="Compare the three uses of fir segment S01">
         <video id="sg-loop" muted loop playsinline preload="none" width="1600" height="900"
-          data-media-poster="assets/daylight/fir-study.webp" data-media-src="assets/daylight/fir-study.mp4"
-          aria-label="Earthwise Salvage 120452. SAM 2 marks the fir and an edge check excludes a support block. VGGT estimates depth. Aspect ratio error drops from 33.99% with three views to 19.48% with view 03. Segment S01 can become a shelter sill, twelve bench pieces or a pavilion belt and beam."></video>
+          data-media-poster="assets/daylight/fir-space.webp" data-media-src="assets/daylight/fir-space.mp4"
+          aria-label="Earthwise Salvage 120452. SAM 2 isolates the fir. Estimated camera poses and depth place three views in 3D. Six input orders are aligned and weighted. Aspect ratio error drops from 33.99% with three views to 19.48% with view 03. Segment S01 can become a shelter sill, twelve bench pieces or a pavilion belt and beam."></video>
       </a>
       <div class="opening-track" role="group" aria-label="Opening film controls">
         <button type="button" data-cue="0">Photo to 3D</button>
-        <button type="button" data-cue="9.5">Allocation</button>
-        <button type="button" data-cue="16">Daylight</button>
-        <button type="button" data-cue="19">Three uses</button>
-        <button type="button" id="opening-play" aria-label="Play opening film" aria-controls="sg-loop" title="Pause to inspect the five reconstruction steps">Play</button>
+        <button type="button" data-cue="14.5">Allocation</button>
+        <button type="button" data-cue="21">Daylight</button>
+        <button type="button" data-cue="24">Three uses</button>
+        <button type="button" id="opening-play" aria-label="Play opening film" aria-controls="sg-loop" title="Pause to inspect the six reconstruction steps">Play</button>
       </div>
     </div>
     <div class="project-cover-caption">
@@ -99,11 +99,15 @@
       <div class="study-frames" role="group" aria-label="Inspect a reconstruction step while paused" hidden>
         <button type="button" data-still="0.46" aria-label="Seller photos">Photos</button>
         <button type="button" data-still="3" aria-label="SAM 2 mask and support removal">Mask</button>
-        <button type="button" data-still="4.95" aria-label="VGGT relative depth and three views">Depth</button>
-        <button type="button" data-still="7" aria-label="Multi-view and single-view aspect ratio test">A → B</button>
-        <button type="button" data-still="9.33" aria-label="Three estimated cuts">Cuts</button>
+        <button type="button" data-still="6.98" aria-label="Three camera views in one point cloud">Views</button>
+        <button type="button" data-still="9" aria-label="Weighted fusion of six input orders">Fusion</button>
+        <button type="button" data-still="12" aria-label="Multi-view and single-view aspect ratio test">A → B</button>
+        <button type="button" data-still="14.33" aria-label="Three estimated cuts">Cuts</button>
       </div>
-      <a href="#comparison"><strong>Compare three designs <span aria-hidden="true">↗</span></strong></a>
+      <div class="opening-actions">
+        <button type="button" data-watch="fir-fusion" aria-haspopup="dialog" aria-controls="film-screen"><span aria-hidden="true">▶</span> VGGT replay · 0:18</button>
+        <a href="#comparison"><strong>Compare three designs <span aria-hidden="true">↗</span></strong></a>
+      </div>
     </div>
   </section>
 </div>
@@ -203,7 +207,7 @@
   <div id="parallel58" aria-label="Three cases side by side">
     <p>Loading the three allocation records…</p>
   </div>
-  <nav class="f-endlinks" aria-label="Compare in detail"><a href="#fir-trace">Inspect one cut plan ↓</a><a href="#depth-study">54-board test ↗</a><a href="#quantity">Whole-project volumes ↗</a><a href="#films">All 11 films ↗</a></nav>
+  <nav class="f-endlinks" aria-label="Compare in detail"><a href="#fir-trace">Inspect one cut plan ↓</a><a href="#depth-study">54-board test ↗</a><a href="#quantity">Whole-project volumes ↗</a><a href="#films">All 12 films ↗</a></nav>
 </section>
 <section class="sg">
 <section class="rx" id="fir-trace" aria-label="One board, three briefs"></section>
@@ -1044,7 +1048,11 @@
 <div class="film-line61"><h3><span>02</span> Form generation</h3><div class="media61"><figure><video controls playsinline preload="none" aria-label="Timber Shelter / Form generation" data-media-poster="assets/built/case1-design.webp?v=56" data-media-src="assets/built/case1-design.mp4?v=56"></video><figcaption><strong>Timber Shelter</strong><span>0:22</span></figcaption></figure><figure><video controls playsinline preload="none" aria-label="Contour Bench / Form generation" data-media-poster="assets/built/case2-design.webp?v=56" data-media-src="assets/built/case2-design.mp4?v=56"></video><figcaption><strong>Contour Bench</strong><span>0:22</span></figcaption></figure><figure><video controls playsinline preload="none" aria-label="Open Pavilion / Form generation" data-media-poster="assets/built/case3-design.webp?v=56" data-media-src="assets/built/case3-design.mp4?v=56"></video><figcaption><strong>Open Pavilion</strong><span>0:22</span></figcaption></figure></div></div>
 <div class="film-line61" id="daylight"><h3><span>03</span> Daylight studies</h3>
 <p class="day63-note">Each piece uses colour and grain from its seller photo or coloured point cloud. Hidden faces and end grain are approximations.</p><div class="media61"><figure><video controls playsinline preload="none" aria-label="Timber Shelter / Daylight studies" data-media-poster="assets/daylight/case1-render.webp" data-media-src="assets/daylight/case1-render.mp4"></video><figcaption><strong>Timber Shelter</strong><span>0:12</span></figcaption></figure><figure><video controls playsinline preload="none" aria-label="Contour Bench / Daylight studies" data-media-poster="assets/daylight/case2-render.webp" data-media-src="assets/daylight/case2-render.mp4"></video><figcaption><strong>Contour Bench</strong><span>0:12</span></figcaption></figure><figure><video controls playsinline preload="none" aria-label="Open Pavilion / Daylight studies" data-media-poster="assets/daylight/case3-render.webp" data-media-src="assets/daylight/case3-render.mp4"></video><figcaption><strong>Open Pavilion</strong><span>0:12</span></figcaption></figure></div></div>
-<div class="film-line61"><h3><span>04</span> Project &amp; process</h3><div class="media61 pair61"><figure><video controls playsinline preload="none" aria-label="Second Grain / Opening film" data-media-poster="assets/daylight/fir-study.webp" data-media-src="assets/daylight/fir-study.mp4"></video><figcaption><strong>Second Grain</strong><span>0:25</span></figcaption></figure><figure><video controls playsinline preload="none" aria-label="Material Stock / From seller photos to usable timber" data-media-poster="assets/stock-story/poster.webp" data-media-src="assets/stock-story/material-stock.mp4"></video><figcaption><strong>Material Stock</strong><span>0:48</span></figcaption></figure></div></div>
+<div class="film-line61"><h3><span>04</span> Project &amp; process</h3><div class="media61">
+  <figure><video controls playsinline preload="none" aria-label="Second Grain / Opening film" data-media-poster="assets/daylight/fir-space.webp" data-media-src="assets/daylight/fir-space.mp4"></video><figcaption><strong>Second Grain</strong><span>0:30</span></figcaption></figure>
+  <figure><video id="fir-fusion-film" controls playsinline preload="none" aria-label="VGGT / Three camera views and six input orders for fir 120452" data-media-poster="assets/daylight/fir-fusion.webp" data-media-src="assets/daylight/fir-fusion.mp4"></video><figcaption><strong>VGGT reconstruction</strong><span>0:18</span></figcaption></figure>
+  <figure><video controls playsinline preload="none" aria-label="Material Stock / From seller photos to usable timber" data-media-poster="assets/stock-story/poster.webp" data-media-src="assets/stock-story/material-stock.mp4"></video><figcaption><strong>Material Stock</strong><span>0:48</span></figcaption></figure>
+</div></div>
 </section>
 </div>
 <div data-chapter="case1" id="case1" hidden class="case-detail" data-case-detail="1">
@@ -1162,8 +1170,8 @@
  <video controls playsinline preload="none" aria-label="Material Stock process film with on-screen explanations" poster="assets/stock-story/poster.webp" src="assets/stock-story/material-stock.mp4"></video>
  <div class="stock-film-bar"><button data-start="0">Photos</button><button data-start="10">VGGT</button><button data-start="22">B / C</button><button data-start="32">Reuse</button><button data-start="37">Cuts</button><a download="Second-Grain-Material-Stock.mp4" href="assets/stock-story/material-stock.mp4">MP4 ↓</a></div>
 </dialog>
-<dialog id="film-screen" aria-label="Case film">
-<header><span></span><button aria-label="Close film">Close ×</button></header>
+<dialog id="film-screen" aria-labelledby="film-title">
+<header><span id="film-title"></span><button aria-label="Close film">Close ×</button></header>
 <video controls playsinline preload="none"></video>
 <footer><span></span><a class="hr-next" hidden>Structural Hierarchy →</a><a download>Download MP4 ↓</a></footer>
 </dialog>

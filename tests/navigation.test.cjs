@@ -62,15 +62,31 @@ test('the opening leads into comparison and its cues fit both edits',()=>{
   const cover=html.split('id="cover"')[1].split('data-chapter="overview"')[0];
   assert.match(cover,/class="project-cover-entry" href="#comparison"/);
   const times=[...cover.matchAll(/data-cue="([\d.]+)"/g)].map(x=>Number(x[1]));
-  assert.deepEqual(times,[0,9.5,16,19]);
+  assert.deepEqual(times,[0,14.5,21,24]);
   const stills=[...cover.matchAll(/data-still="([\d.]+)"/g)].map(x=>Number(x[1]));
-  assert.equal(stills.length,5);
+  assert.deepEqual(stills,[0.46,3,6.98,9,12,14.33]);
   assert.ok(stills.every((v,i)=>v>(stills[i-1]||0)&&v<times[1]));
   for(const suffix of ['', '-portrait']){
-    const file='assets/daylight/fir-study'+suffix;
+    const file='assets/daylight/fir-space'+suffix;
     for(const type of ['webp','mp4'])assert.ok(fs.statSync(path.join(__dirname,'..','showcase',file+'.'+type)).size);
   }
-  assert.equal(html.split('data-media-src="assets/daylight/fir-study.mp4"').length-1,2);
+  assert.equal(html.split('data-media-src="assets/daylight/fir-space.mp4"').length-1,2);
+  assert.match(read('stock-maps.js'),/assets\/daylight\/fir-space/);
+});
+test('the VGGT film opens from the cover and input-order study and has a gallery player',()=>{
+  const cover=html.split('id="cover"')[1].split('data-chapter="overview"')[0];
+  const study=read('research57.js');
+  for(const page of [cover,study]){
+    assert.match(page,/data-watch="fir-fusion" aria-haspopup="dialog" aria-controls="film-screen"/);
+  }
+  assert.match(study,/href="#ms-fusion"/);
+  const films=html.split('id="films"')[1].split('data-chapter="case1"')[0];
+  assert.match(films,/id="fir-fusion-film"[^>]*data-media-src="assets\/daylight\/fir-fusion\.mp4"/);
+  assert.match(films,/VGGT reconstruction<\/strong><span>0:18/);
+  for(const type of ['webp','mp4']){
+    const file='assets/daylight/fir-fusion.'+type;
+    assert.ok(fs.statSync(path.join(__dirname,'..','showcase',file)).size);
+  }
 });
 test('each case film strip opens with allocation',()=>{
   for(const i of [1,2,3]){
@@ -130,5 +146,6 @@ test('film deep links preserve the player chapter and inline gallery',()=>{
   const gallery=html.split('id="films"')[1].split('data-chapter="case1"')[0];
   const headings=[...gallery.matchAll(/<h3><span>(\d+)<\/span> (.*?)<\/h3>/g)].map(x=>x[1]+' '+x[2]);
   assert.deepEqual(headings.slice(0,3),['01 Material allocation','02 Form generation','03 Daylight studies']);
-  assert.equal(new Set([...gallery.matchAll(/data-media-src="([^"]+\.mp4[^"]*)"/g)].map(x=>x[1])).size,11);
+  assert.equal(new Set([...gallery.matchAll(/data-media-src="([^"]+\.mp4[^"]*)"/g)].map(x=>x[1])).size,12);
+  assert.match(html,/All 12 films/);
 });
